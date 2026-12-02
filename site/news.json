@@ -1,69 +1,78 @@
 {
-  "updatedAt": "2026-11-30T23:11:24.102Z",
+  "updatedAt": "2026-12-02T07:38:41.195Z",
   "ai": false,
   "items": [
     {
-      "title": "Inmetro suspende mais dois registros de módulos fotovoltaicos no Brasil",
+      "title": "Inmetro reativa registro de módulo fotovoltaico de 620W da Pulling",
       "summary": "",
       "category": "mercado",
       "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHEwaXBJVURvUW5lRk50ZllaT2pLVmdQdVFGVW5YNmhKUFBRRVpLV1FlN2hDUzBHdEJEVmdZSGdMQTlQYl9uN2phZklsYU5uS2hqV2p4eXZjWHVxU2k2NTBjVFVEaE1YbFQ4RHhHUnBTLW05UjB3Tmt2cmM2dEVtNjZoSnU4Zw?oc=5",
-      "publishedAt": "2026-11-30T20:44:41.000Z"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tN20wNDFtVTFGUkllbU5HN0hWREFDWUhkeEdvYW1CM096ZDZRS2JBbjBpQk9qdzRsMjRsU2g5WWFWSGNDWThVV1g3M2RZVi1Lang1QUp1alFuMlVsYi1IS09ZWDhpMTRValhtbzM5a3NJdjJ1aVdkQg?oc=5",
+      "publishedAt": "2026-12-01T19:46:45.000Z"
     },
     {
-      "title": "Justiça do Piauí afasta cobrança de ICMS sobre excedente de energia solar",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pdjJSejVvdnlkQUhoT2NFenZBcDRaQkVsanhuZWtsUVpZWHk3dzAxYUd0Zm44THVmOVJWa1pzV2lISVpfQU03Tk5ST0lzVFdMWWxKNEs0eUFvRmN3REJuc2E1cmtxZjJMX0FyVFpLdUdkVmZ1OGc?oc=5",
-      "publishedAt": "2026-11-30T19:06:37.000Z"
-    },
-    {
-      "title": "OSDA Solar obtém certificação do Inmetro para inversores híbridos de 6 kW e 10 kW",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUlmV0ZBczltc05FNlMwVGRKVDE5MFF5MU0yWldlV1YzdjhkUktKYWpIR081U2FNTUhRQVBNWkhPSjBDemhkNGpqSjRLeHJMOFVCUnJhTVFwWHlkSmhaWGdaVHdyc29udEY1ZklWRlB2Q1JfdkdUclJSLVZHSWpzbjFQME0?oc=5",
-      "publishedAt": "2026-11-30T17:08:34.000Z"
-    },
-    {
-      "title": "Matão (SP) inaugura primeira usina fotovoltaica para reduzir gastos com energia pública",
-      "summary": "Sistema instalado no Residencial Villa Verde recebeu investimento de R$ 1,147 milhão e tem geração estimada de 53 MWh por mês, com economia…",
-      "category": "mercado",
+      "title": "Aneel retira Tarifa Hora Certa de pauta e RED pede revisão das regras para geração distribuída",
+      "summary": "Simulações da área técnica da agência indicam que 65,5% dos consumidores com geração distribuída analisados teriam aumento na conta de luz em…",
+      "category": "regulacao",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/11/30/matao-sp-inaugura-primeira-usina-fotovoltaica-para-reduzir-gastos-com-energia-publica/",
-      "publishedAt": "2026-11-30T13:37:26.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/01/aneel-retira-tarifa-hora-certa-de-pauta-e-red-pede-revisao-das-regras-para-geracao-distribuida/",
+      "publishedAt": "2026-12-01T18:45:59.000Z"
     },
     {
-      "title": "Cooperativa agrícola reduz custos com energia por meio de aluguel de usinas solares",
-      "summary": "Parceria entre Nater Coop e Fortlev Solar permite compensar o consumo de 27 unidades da cooperativa em 14 municípios do Espírito Santo, com…",
+      "title": "Onde a rede não chega: energia solar com baterias amplia aplicações off-grid",
+      "summary": "",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EQkozUmxieTZfdmxJVUJlb2hydjVqZDQ0SWRueFV0X0tQSEU0VnliMjdSZWNpWFlpSDFVaHJWYVBJeUY2cjFkdm52TzlSZVdLZkZmYXpRMktfWWVPUTNkWDc4OURwbW9sS2plVGJRZm4?oc=5",
+      "publishedAt": "2026-12-01T17:56:00.000Z"
+    },
+    {
+      "title": "6 coisas que todo integrador precisa saber sobre sistema fotovoltaico em 2027",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Portal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVHZXJxNkstMDZzRm9ycXFiS3V5Q1RSdWlvVUpiZW9mQUpiT2VhSFEtdkFUY0V3TjJkTzhDRi1QY0F3MU1xSWVnN2tEc2VLTVRIVFdCUjg5S0FwWkl6TGtKRGdIQWNiOHBfdFZQMElmcVZ3ZlpUWFNxYkFjM1FNNnZwbk9XWEpjOGNFYW02OUZjcUJhSDEwakRnRVU5eVNBWmZYX2FkWTBhWVJQYm9DbXlOWkVxSzFldmVhUFlCaURZTkU?oc=5",
+      "publishedAt": "2026-12-01T16:52:18.000Z"
+    },
+    {
+      "title": "Quanto tempo dura uma placa solar? Vida útil pode ultrapassar 25 anos",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Portal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1Y4ZTFsTURETHlwR1NTeEdjM1Zvd09pLU1nR3NHdTUyUTZodEQ2ZmZwbXlYaEZyRmotUllHNmMtZFpCRDRzNkFDcXMzYktpSUV0RVRIOW03MmctWlM2SERpd3Vqc1NiajhxbmZaTHVidUtVTkZ0Z3BOa0ZvaWJZWEdyOXBTdjRFZzZVdk5wVndtdW1rZDd2MXpGV0ZUZkFtSDlPcWMxZGlSNkxWYnd5VDNZV0loUk5vTEFF?oc=5",
+      "publishedAt": "2026-12-01T16:27:07.000Z"
+    },
+    {
+      "title": "Comissionamento é o investimento mais barato em confiabilidade de uma usina, avalia Aldo Solar",
+      "summary": "",
       "category": "precos",
       "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/11/30/cooperativa-agricola-reduz-custos-com-energia-por-meio-de-aluguel-de-usinas-solares/",
-      "publishedAt": "2026-11-30T12:12:08.000Z"
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVk41SUZMTUlfZWRobUpzbVlmcWs5UFdmS09kY3BKV09jLTBOUHVpaWdITDl6c2xDLVZWbDlLVUNGNFZIVktFVGowY2ZmTHd5ZWxLUUpXNHgwb3RyLTJQOWlZd2RaVjNEdUs3ek8wTl9iVklGaEswdnNQOC1nSU5FcDBfWmYwd1FZelZxekg3ZkdWX201MVR3Z3dFdTBUdw?oc=5",
+      "publishedAt": "2026-12-01T13:16:13.000Z"
     },
     {
-      "title": "‘Greenhushing’, queda dos preços de módulos e baterias e os novos gargalos do setor solar",
-      "summary": "O greenhushing reflete uma mudança de prioridades, com maior valorização do desempenho ambiental em detrimento da divulgação pública de…",
+      "title": "ONS disponibiliza simulador para estimar curtailment de geração solar e eólica",
+      "summary": "Ferramenta de código aberto permite realizar projeções horárias dos cortes de geração por subsistema e fonte, considerando cenários de demanda,…",
+      "category": "mercado",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/01/ons-disponibiliza-simulador-para-estimar-curtailment-de-geracao-solar-e-eolica/",
+      "publishedAt": "2026-12-01T12:30:51.000Z"
+    },
+    {
+      "title": "Assaí instala BESS em cinco lojas na Bahia e no Pará",
+      "summary": "Projeto desenvolvido em parceria com a Matrix Energia utiliza os sistemas para reduzir a demanda nos horários de ponta e reforçar a segurança…",
       "category": "armazenamento",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/11/30/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck/",
-      "publishedAt": "2026-11-30T11:05:00.000Z"
-    },
-    {
-      "title": "Justiça do Piauí derruba cobrança de ICMS sobre excedente de energia solar",
-      "summary": "Painel-Solar-Fotovoltaico-Microgeracao-GD-MicroGD-Foto-Divulgacao-SunVolt- O Tribunal de Justiça do Estado do Piauí (TJ-PI) julgou procedente,…",
-      "category": "mercado",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/regulacao/justica-do-piaui-derruba-cobranca-de-icms-sobre-excedente-de-energia-solar/",
-      "publishedAt": "2026-11-30T19:51:03.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/01/assai-instala-bess-em-cinco-lojas-na-bahia-e-no-para/",
+      "publishedAt": "2026-12-01T12:32:04.000Z"
     },
     {
       "title": "Temporais: Aneel diz que reparo emergencial é risco da distribuidora",
@@ -75,22 +84,13 @@
       "publishedAt": "2026-11-30T20:01:01.000Z"
     },
     {
-      "title": "O leilão das baterias é na quarta. O governo mexeu na regra do jogo na véspera",
+      "title": "Com eólicas no RN, Spic Brasil supera 2,7 GW em ativos de energia limpa",
       "summary": "",
-      "category": "armazenamento",
+      "category": "mercado",
       "region": "BR",
-      "source": "Portal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnNJTnlUUV9vc2Eta2RKYkk1cURzbG96eC1HOVlwYVU3WW5Rck82N3pSbUpVajlVLUZGTHZYNHg3a0swQllKel9OMklaVXU5bi0zc1htY0FEc0xGa2FaVHVfNFZPcXE2aDhSRU5VVnpnel9KVlhPMlpuRVVZTzlnMUJSMUozcGVlRlFNdUd2X3l0YlE0aTZtSXpvdmFIUTZZdDdvT2hVcWJPS0dxZUp6dnhaeTlEaVdXWkJPQXprQWljSTA?oc=5",
-      "publishedAt": "2026-11-30T17:04:22.000Z"
-    },
-    {
-      "title": "Leilões de baterias ocorrerão sem definição de quem paga a conta",
-      "summary": "Baterias associadas a painéis solares Os primeiros leilões de reserva de capacidade para contratação de sistemas de armazenamento de energia em…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/armazenamento/leiloes-de-baterias-ocorrerao-sem-definicao-do-rateio-dos-custos/",
-      "publishedAt": "2026-11-30T22:43:36.000Z"
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzd3b0Q3eG9KQVNNYUs0MElkRFMyTjVKblBUY2pPNHdTWkVBTWFzSzFSU0wwSnpRc2IzdENXcjBSWTVGaGpBa3ZhOGJBV1NJRk1DRzEwc3Z6cURtNko3VGpsdTMtVHlsc1Zha3BtNDhNVGhIRzE0SlluWGo1ZkRZSndWcWduRXZxa0lJUUR1dV9YRDNiQlZFQjV1Ykc3WjhLcFEwVVc5NXMzMHQ4VWhMeFVyTEtDLWtQVjVN?oc=5",
+      "publishedAt": "2026-12-01T21:45:00.000Z"
     }
   ],
   "tariffFlag": {
