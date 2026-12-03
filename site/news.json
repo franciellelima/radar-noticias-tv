@@ -1,96 +1,96 @@
 {
-  "updatedAt": "2026-12-02T07:38:41.195Z",
+  "updatedAt": "2026-12-03T12:22:35.114Z",
   "ai": false,
   "items": [
     {
-      "title": "Inmetro reativa registro de módulo fotovoltaico de 620W da Pulling",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tN20wNDFtVTFGUkllbU5HN0hWREFDWUhkeEdvYW1CM096ZDZRS2JBbjBpQk9qdzRsMjRsU2g5WWFWSGNDWThVV1g3M2RZVi1Lang1QUp1alFuMlVsYi1IS09ZWDhpMTRValhtbzM5a3NJdjJ1aVdkQg?oc=5",
-      "publishedAt": "2026-12-01T19:46:45.000Z"
+      "title": "Instalações solares globais se aproximam de 650 GW em 2026, enquanto tarifas de 15% nos EUA e normas chinesas remodelam a oferta",
+      "summary": "Nova análise da Intertek CEA mostra como os limites às importações nos Estados Unidos, a desativação de fábricas de polissilício na China e os…",
+      "category": "regulacao",
+      "region": "INT",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/03/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply/",
+      "publishedAt": "2026-12-03T10:20:00.000Z"
     },
     {
-      "title": "Aneel retira Tarifa Hora Certa de pauta e RED pede revisão das regras para geração distribuída",
-      "summary": "Simulações da área técnica da agência indicam que 65,5% dos consumidores com geração distribuída analisados teriam aumento na conta de luz em…",
-      "category": "regulacao",
+      "title": "Power Roll anuncia recorde mundial de eficiência de 12,5% para módulo solar de perovskita imprimível de 48,2 cm²",
+      "summary": "A tecnologia solar de perovskita flexível da Power Roll utiliza uma arquitetura de contato traseiro com microcanais, livre de índio, desenvolvida…",
+      "category": "tecnologia",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/01/aneel-retira-tarifa-hora-certa-de-pauta-e-red-pede-revisao-das-regras-para-geracao-distribuida/",
-      "publishedAt": "2026-12-01T18:45:59.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/03/power-roll-claims-world-record-efficiency-of-12-5-for-48-2-cm2-printable-peroskvite-solar-module/",
+      "publishedAt": "2026-12-03T10:00:00.000Z"
     },
     {
-      "title": "Onde a rede não chega: energia solar com baterias amplia aplicações off-grid",
+      "title": "Armazenamento ganha relevância no Brasil e amplia as possibilidades dos projetos fotovoltaicos",
       "summary": "",
       "category": "armazenamento",
       "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EQkozUmxieTZfdmxJVUJlb2hydjVqZDQ0SWRueFV0X0tQSEU0VnliMjdSZWNpWFlpSDFVaHJWYVBJeUY2cjFkdm52TzlSZVdLZkZmYXpRMktfWWVPUTNkWDc4OURwbW9sS2plVGJRZm4?oc=5",
-      "publishedAt": "2026-12-01T17:56:00.000Z"
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcThfM0pCb1ZfT3E5VkNIOWRPNGFJazVHTlZNcjRFcUY0dVNYckNWdVVKRE82QW1DRmVtbGNPUVlfaWRaZVd3VUpEMGR3SkNJYnVsa1lNSVp4SjhBRDVPN1c4SVd3dHhLQi1aem5Ob3BtSUhQMzlYLWN0UFVtVlZOak5nRV9VSkdRYmNTd190bkJ0UQ?oc=5",
+      "publishedAt": "2026-12-02T17:17:42.000Z"
     },
     {
-      "title": "6 coisas que todo integrador precisa saber sobre sistema fotovoltaico em 2027",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Portal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVHZXJxNkstMDZzRm9ycXFiS3V5Q1RSdWlvVUpiZW9mQUpiT2VhSFEtdkFUY0V3TjJkTzhDRi1QY0F3MU1xSWVnN2tEc2VLTVRIVFdCUjg5S0FwWkl6TGtKRGdIQWNiOHBfdFZQMElmcVZ3ZlpUWFNxYkFjM1FNNnZwbk9XWEpjOGNFYW02OUZjcUJhSDEwakRnRVU5eVNBWmZYX2FkWTBhWVJQYm9DbXlOWkVxSzFldmVhUFlCaURZTkU?oc=5",
-      "publishedAt": "2026-12-01T16:52:18.000Z"
-    },
-    {
-      "title": "Quanto tempo dura uma placa solar? Vida útil pode ultrapassar 25 anos",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Portal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1Y4ZTFsTURETHlwR1NTeEdjM1Zvd09pLU1nR3NHdTUyUTZodEQ2ZmZwbXlYaEZyRmotUllHNmMtZFpCRDRzNkFDcXMzYktpSUV0RVRIOW03MmctWlM2SERpd3Vqc1NiajhxbmZaTHVidUtVTkZ0Z3BOa0ZvaWJZWEdyOXBTdjRFZzZVdk5wVndtdW1rZDd2MXpGV0ZUZkFtSDlPcWMxZGlSNkxWYnd5VDNZV0loUk5vTEFF?oc=5",
-      "publishedAt": "2026-12-01T16:27:07.000Z"
-    },
-    {
-      "title": "Comissionamento é o investimento mais barato em confiabilidade de uma usina, avalia Aldo Solar",
-      "summary": "",
+      "title": "Brasil pode alcançar 305 GW de energia solar e 92% de geração renovável até 2050",
+      "summary": "Estudo do IDEA, da Transforma e do Instituto E+ indica que a expansão acelerada das fontes solar e eólica pode elevar a participação das…",
       "category": "precos",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVk41SUZMTUlfZWRobUpzbVlmcWs5UFdmS09kY3BKV09jLTBOUHVpaWdITDl6c2xDLVZWbDlLVUNGNFZIVktFVGowY2ZmTHd5ZWxLUUpXNHgwb3RyLTJQOWlZd2RaVjNEdUs3ek8wTl9iVklGaEswdnNQOC1nSU5FcDBfWmYwd1FZelZxekg3ZkdWX201MVR3Z3dFdTBUdw?oc=5",
-      "publishedAt": "2026-12-01T13:16:13.000Z"
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/02/brasil-pode-alcancar-305-gw-de-energia-solar-e-92-de-geracao-renovavel-ate-2050/",
+      "publishedAt": "2026-12-02T16:03:24.000Z"
     },
     {
-      "title": "ONS disponibiliza simulador para estimar curtailment de geração solar e eólica",
-      "summary": "Ferramenta de código aberto permite realizar projeções horárias dos cortes de geração por subsistema e fonte, considerando cenários de demanda,…",
+      "title": "Proteção externa contra surtos exige atenção em sistemas fotovoltaicos híbridos",
+      "summary": "",
       "category": "mercado",
       "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/01/ons-disponibiliza-simulador-para-estimar-curtailment-de-geracao-solar-e-eolica/",
-      "publishedAt": "2026-12-01T12:30:51.000Z"
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nbTMzYndQY0tyLUxvS2NMb3QxeWI2RnNKb1pKQlIwMXdYcG4wOTRtaExUX1oxZjA0OGlPTGx5S18wUl9hR1N2dDJqdWhTYTA2TWdzeWM0eld5VG5PWVYtY04ycjhUdHJiSXNoeERTT0xBWmoyX18wNXBQMA?oc=5",
+      "publishedAt": "2026-12-02T13:51:35.000Z"
     },
     {
-      "title": "Assaí instala BESS em cinco lojas na Bahia e no Pará",
-      "summary": "Projeto desenvolvido em parceria com a Matrix Energia utiliza os sistemas para reduzir a demanda nos horários de ponta e reforçar a segurança…",
+      "title": "Rui Costa deve substituir Alexandre Silveira no Ministério de Minas e Energia",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEF2N3dzZ3B5RGZNNUl1d2V0di1abFB0THZvVUd0ZV9adFItN29sWTBYQ3NTeTh2TmJqQ2JVUkdlejlLZ0xxYlRNdjdTQUVBM1p1aUpaYzdZdGRwVHFTdHFsNF9WcXdjQXVNZkt5clVieHB4VzhNbHE2UGtQUE5RdnFKclNuUQ?oc=5",
+      "publishedAt": "2026-12-03T11:57:16.000Z"
+    },
+    {
+      "title": "Primeiro leilão de baterias contrata 2,17 GW com deságio de 53,58%",
+      "summary": "",
       "category": "armazenamento",
       "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/01/assai-instala-bess-em-cinco-lojas-na-bahia-e-no-para/",
-      "publishedAt": "2026-12-01T12:32:04.000Z"
-    },
-    {
-      "title": "Temporais: Aneel diz que reparo emergencial é risco da distribuidora",
-      "summary": "",
-      "category": "regulacao",
-      "region": "BR",
       "source": "Portal Solar",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGpzWlV2RjA3X3AzM2hKR0dhNnAyWkN2Um9FcWlUYmdhX2V3RVg4V3RBd2dLY19yZVdjWlFweE9sd2JPdEl6amFYUU1zTGttRzlRaXlWLVZZT2hEVzV5MzhkbjFyc3YtSGlxNTlid2lXU0xRREJOTjBhRk1UVWhKbU90SnpBTmdjNGI5ZVZJVnc2Vl9BWmQwb0oxR2RKYXhEeEcyTXhPWV94Z2VEN19QYnBhaGRPVGVMcjFCeVVTRUVlN0RV?oc=5",
-      "publishedAt": "2026-11-30T20:01:01.000Z"
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYmRIa2htMXBBb0RtazhDaTRLb2lfRWZEeWUtOXJBeXlfYzBMVkY5MGtvSlFwZ05vUGxRRlVDUzVEM1l3cjdUcEJBSTQyUDhjNzVtX3cwRHBOYjJBaVplNjRTWFFyWUhQM1dUcmNpMXh4RnhhYmZ5VnFHLVBDd1U0OUp0VkpDeFVsdVowcmpvVnQwalV5TS0wMGdEY0ozUXFjUFRaeHdUOGl5VURGcmtUdm5vY2RJTHBtWWtfcHVFamJ0VHgyeDdTU3dJaTFiQQ?oc=5",
+      "publishedAt": "2026-12-03T11:35:31.000Z"
     },
     {
-      "title": "Com eólicas no RN, Spic Brasil supera 2,7 GW em ativos de energia limpa",
+      "title": "WEG chega ao Tocantins com Imersão Híbridos Avançados e amplia capacitação pelo Brasil",
       "summary": "",
       "category": "mercado",
       "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzd3b0Q3eG9KQVNNYUs0MElkRFMyTjVKblBUY2pPNHdTWkVBTWFzSzFSU0wwSnpRc2IzdENXcjBSWTVGaGpBa3ZhOGJBV1NJRk1DRzEwc3Z6cURtNko3VGpsdTMtVHlsc1Zha3BtNDhNVGhIRzE0SlluWGo1ZkRZSndWcWduRXZxa0lJUUR1dV9YRDNiQlZFQjV1Ykc3WjhLcFEwVVc5NXMzMHQ4VWhMeFVyTEtDLWtQVjVN?oc=5",
-      "publishedAt": "2026-12-01T21:45:00.000Z"
+      "source": "Portal Solar",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONGl3VEtIekFXcFFaTE5tbkxaZW1tLWpXNW9Vemo1R3ZHbHRDQnFFUy1xb1l4OUJIb3Z3dGp6TGhoZ0lfd1ZNSDFVMU5tTVpsU1VBS0xEZ3gwUl9JZHNkYnBUNHNXd2VURHRscjFkampGODlQbDJxNk5wNXkwbXBJM1hLcnpjbjduZTVaSzhrMnlkUjhlbjRQWFYyRXpTcGVtVUFUNXdNUDRRUVh1SER6UnBpcmZMT0pUX0ljR2tGeXFmLXoxdzhVbVVRZEMtajZHY3VqMGxUSzhXcTA?oc=5",
+      "publishedAt": "2026-12-02T16:41:36.000Z"
+    },
+    {
+      "title": "Primeiro leilão de baterias do país começa com custo em disputa",
+      "summary": "",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "Portal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0lDN3Jka2hqcXlldU44b0Job2ZYUkhwR21sNXkzeTZvamFVMWhuZ0pZeXBZR2kzRGNYWUhWYkgwN0hKN3lVejZUX1VQQ29mcTNuVmNYQU9WdU5hV25wNV96b2U2emJXRDJkSVdXYy1kQ2kwR0xVN1ZQcGI4RkJ5MllNYUpUbHlvMnVHMmVEdWdmYjlaTXE4NEtGTk9VYjc1ZWxjSzVCd0RkcXlaRVlQX1ktZUQzdG5Sa1hfZWt4NzNZLUpBNE1RaUV3aw?oc=5",
+      "publishedAt": "2026-12-02T11:48:02.000Z"
+    },
+    {
+      "title": "Engie e CPFL somam 390 MW em projetos vencedores do leilão de baterias",
+      "summary": "Sistemas de baterias integrados a geração solar nos Estados Unidos (Alamon) A Engie Brasil e a CPFL Energia contrataram um total de 390 MW de…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/engie-e-cpfl-somam-390-mw-em-projetos-vencedores-do-leilao-de-baterias/",
+      "publishedAt": "2026-12-03T11:58:49.000Z"
     }
   ],
   "tariffFlag": {
