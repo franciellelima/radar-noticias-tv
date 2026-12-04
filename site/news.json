@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-03T12:22:35.114Z",
+  "updatedAt": "2026-12-04T08:28:31.694Z",
   "ai": false,
   "items": [
+    {
+      "title": "Mercado solar brasileiro deve encolher 34% em 2027, projeta ABSOLAR",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91RnBHdk10dVhSTVBQekZaZkJtekM0aUxJZmxsV09kZzVVNWlaRUcwTmZUN3U0SEZ3QTg0R3lQZUtXVkxlY0pqUXlRb3Z6VmpERTdNSHdMdXRKNDV5eURTOVlkTlpEUVVnNXZ6WmF1N3FlUQ?oc=5",
+      "publishedAt": "2026-12-03T16:51:46.000Z"
+    },
+    {
+      "title": "Mercado solar deve recuar 30% em 2027, enquanto armazenamento cresce quase 70%, projeta Absolar",
+      "summary": "Brasil deverá adicionar quase 7 GW de capacidade fotovoltaica no próximo ano, apesar da retração da geração centralizada e distribuída; baterias…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/03/mercado-solar-deve-recuar-30-em-2027-enquanto-armazenamento-cresce-quase-70-projeta-absolar/",
+      "publishedAt": "2026-12-03T12:32:48.000Z"
+    },
     {
       "title": "Instalações solares globais se aproximam de 650 GW em 2026, enquanto tarifas de 15% nos EUA e normas chinesas remodelam a oferta",
       "summary": "Nova análise da Intertek CEA mostra como os limites às importações nos Estados Unidos, a desativação de fábricas de polissilício na China e os…",
@@ -30,31 +48,22 @@
       "publishedAt": "2026-12-02T17:17:42.000Z"
     },
     {
-      "title": "Brasil pode alcançar 305 GW de energia solar e 92% de geração renovável até 2050",
-      "summary": "Estudo do IDEA, da Transforma e do Instituto E+ indica que a expansão acelerada das fontes solar e eólica pode elevar a participação das…",
+      "title": "Mercado solar brasileiro deve encolher 34% em 2027, diz Absolar",
+      "summary": "Usina solar em aterro sanitário / Crédito: MTR Solar (Divulgação) O mercado de energia solar fotovoltaica no Brasil deve registrar uma nova…",
       "category": "precos",
       "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/02/brasil-pode-alcancar-305-gw-de-energia-solar-e-92-de-geracao-renovavel-ate-2050/",
-      "publishedAt": "2026-12-02T16:03:24.000Z"
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/geracao/mercado-solar-brasileiro-deve-encolher-34-em-2027-diz-absolar/",
+      "publishedAt": "2026-12-03T18:25:13.000Z"
     },
     {
-      "title": "Proteção externa contra surtos exige atenção em sistemas fotovoltaicos híbridos",
+      "title": "Luz acaba durante audiência sobre falhas no fornecimento de energia",
       "summary": "",
       "category": "mercado",
       "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nbTMzYndQY0tyLUxvS2NMb3QxeWI2RnNKb1pKQlIwMXdYcG4wOTRtaExUX1oxZjA0OGlPTGx5S18wUl9hR1N2dDJqdWhTYTA2TWdzeWM0eld5VG5PWVYtY04ycjhUdHJiSXNoeERTT0xBWmoyX18wNXBQMA?oc=5",
-      "publishedAt": "2026-12-02T13:51:35.000Z"
-    },
-    {
-      "title": "Rui Costa deve substituir Alexandre Silveira no Ministério de Minas e Energia",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEF2N3dzZ3B5RGZNNUl1d2V0di1abFB0THZvVUd0ZV9adFItN29sWTBYQ3NTeTh2TmJqQ2JVUkdlejlLZ0xxYlRNdjdTQUVBM1p1aUpaYzdZdGRwVHFTdHFsNF9WcXdjQXVNZkt5clVieHB4VzhNbHE2UGtQUE5RdnFKclNuUQ?oc=5",
-      "publishedAt": "2026-12-03T11:57:16.000Z"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGYXpJcWJfZm1GaF9oWlV4TjZVVkZONmY2OGFNRUhkVFhZVUl0ZnllN3JFMk1TT1Jid2dtZDh1eGJSSG1NSVBGLVJKeWpWdDBXZHZoTHc4UFZNdm92TVhEdVJOZGtnQUU0dFRfNkZzN2hpYjQ?oc=5",
+      "publishedAt": "2026-12-03T21:23:04.000Z"
     },
     {
       "title": "Primeiro leilão de baterias contrata 2,17 GW com deságio de 53,58%",
@@ -75,22 +84,13 @@
       "publishedAt": "2026-12-02T16:41:36.000Z"
     },
     {
-      "title": "Primeiro leilão de baterias do país começa com custo em disputa",
-      "summary": "",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "Portal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0lDN3Jka2hqcXlldU44b0Job2ZYUkhwR21sNXkzeTZvamFVMWhuZ0pZeXBZR2kzRGNYWUhWYkgwN0hKN3lVejZUX1VQQ29mcTNuVmNYQU9WdU5hV25wNV96b2U2emJXRDJkSVdXYy1kQ2kwR0xVN1ZQcGI4RkJ5MllNYUpUbHlvMnVHMmVEdWdmYjlaTXE4NEtGTk9VYjc1ZWxjSzVCd0RkcXlaRVlQX1ktZUQzdG5Sa1hfZWt4NzNZLUpBNE1RaUV3aw?oc=5",
-      "publishedAt": "2026-12-02T11:48:02.000Z"
-    },
-    {
-      "title": "Engie e CPFL somam 390 MW em projetos vencedores do leilão de baterias",
-      "summary": "Sistemas de baterias integrados a geração solar nos Estados Unidos (Alamon) A Engie Brasil e a CPFL Energia contrataram um total de 390 MW de…",
+      "title": "Quem está por trás da maior vencedora do leilão de baterias",
+      "summary": "A goiana Enerwatt foi a maior vencedora do primeiro leilão de baterias do Brasil, realizado nesta quarta-feira, 2 de dezembro, com a contratação…",
       "category": "armazenamento",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/engie-e-cpfl-somam-390-mw-em-projetos-vencedores-do-leilao-de-baterias/",
-      "publishedAt": "2026-12-03T11:58:49.000Z"
+      "url": "https://megawhat.uol.com.br/armazenamento/quem-esta-por-tras-da-maior-vencedora-do-leilao-de-baterias/",
+      "publishedAt": "2026-12-03T21:55:57.000Z"
     }
   ],
   "tariffFlag": {
