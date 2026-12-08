@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-07T23:39:53.846Z",
+  "updatedAt": "2026-12-08T21:49:16.703Z",
   "ai": false,
   "items": [
+    {
+      "title": "Canadian Solar deixa distribuição direta no Brasil e concentra atuação em projetos solares e armazenamento",
+      "summary": "Empresa deixará de vender equipamentos e kits fotovoltaicos diretamente por sua plataforma própria e passará a atender esse mercado por meio de…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/08/canadian-solar-deixa-distribuicao-direta-no-brasil-e-concentra-atuacao-em-projetos-solares-e-armazenamento/",
+      "publishedAt": "2026-12-08T12:56:36.000Z"
+    },
+    {
+      "title": "“A geração solar sem armazenamento está praticamente morta na Alemanha”",
+      "summary": "Especialistas do setor reunidos na pv magazine Week Europe 2026 alertaram que a queda dos preços capturados pela geração solar, o aumento dos…",
+      "category": "armazenamento",
+      "region": "INT",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/08/standalone-pv-is-pretty-much-dead-in-germany/",
+      "publishedAt": "2026-12-08T11:13:00.000Z"
+    },
     {
       "title": "Como aeroportos usam energia solar com baterias para não ficarem no escuro",
       "summary": "",
@@ -10,24 +28,6 @@
       "source": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUHRkRHZWSlpUTkY0SnFGemZKazhsbzlCOTRLeHVBMmxzcFhhY012YnBWZ1BZb2N3MlplbEgwMnAzZVZhVEplWXF6NFBpXzZoUUJocW9fNkFTSGcwOUhyNm1OSVBxY1pUbnAybDlCZUJKMFVhMWRyQU1WNXpqVnBqLVZ1a3FmNEU?oc=5",
       "publishedAt": "2026-12-07T21:05:18.000Z"
-    },
-    {
-      "title": "Brasil e China renovam acordo de cooperação para indústria solar por mais cinco anos",
-      "summary": "Entendimento entre Absolar, CPIA e CIETC dá continuidade à parceria iniciada em 2023, com foco em desenvolvimento sustentável, inovação e…",
-      "category": "armazenamento",
-      "region": "INT",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/07/brasil-e-china-renovam-acordo-de-cooperacao-para-industria-solar-por-mais-cinco-anos/",
-      "publishedAt": "2026-12-07T19:08:00.000Z"
-    },
-    {
-      "title": "Elera usa drones e IA para automatizar monitoramento de usinas solares",
-      "summary": "Com investimento de R$ 1,7 milhão, projeto de P&D alcançou 98% de assertividade na detecção de falhas e já inspecionou mais de 5 milhões de…",
-      "category": "precos",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/07/elera-usa-drones-e-ia-para-automatizar-monitoramento-de-usinas-solares/",
-      "publishedAt": "2026-12-07T18:40:34.000Z"
     },
     {
       "title": "2027: o ano em que o mercado solar deixa de crescer em volume e passa a crescer em valor",
@@ -48,31 +48,22 @@
       "publishedAt": "2026-12-07T13:54:56.000Z"
     },
     {
-      "title": "China reduz novas instalações solares em 53,9% e indústria prioriza criação de valor",
-      "summary": "Dados dos três primeiros trimestres de 2026 mostram desaceleração das adições fotovoltaicas e retração na produção de módulos.",
-      "category": "tecnologia",
-      "region": "INT",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/07/china-reduz-novas-instalacoes-solares-em-539-e-industria-prioriza-criacao-de-valor/",
-      "publishedAt": "2026-12-07T13:22:56.000Z"
-    },
-    {
-      "title": "Consumidor com ‘gato solar’ pode perder descontos na conta de luz",
-      "summary": "A Agência Nacional de Energia Elétrica (Aneel) deve apertar as regras para combater o chamado “gato solar”, prática de instalar mais painéis…",
+      "title": "Consumidor com ‘gato solar’ terá até junho de 2027 para regularizar instalação",
+      "summary": "Solares A Agência Nacional de Energia Elétrica (Aneel) aprovou, por unanimidade, nesta terça-feira, 8 de dezembro, novas regras para combater o…",
       "category": "regulacao",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/geracao/micro-e-minigeracao-distribuida/consumidor-com-gato-solar-pode-perder-descontos-na-conta-de-luz/",
-      "publishedAt": "2026-12-07T21:18:18.000Z"
+      "url": "https://megawhat.uol.com.br/regulacao/consumidor-com-gato-solar-tera-ate-junho-de-2027-para-regularizar-instalacao/",
+      "publishedAt": "2026-12-08T18:36:50.000Z"
     },
     {
-      "title": "Petrobras coloca em operação usina solar para abastecer refinaria em MG",
-      "summary": "Regap A Petrobras iniciou a operação comercial da usina solar Regap, de 11 MW de capacidade instalada, em Ibirité, Minas Gerais.",
-      "category": "mercado",
+      "title": "Aneel aprova ECR, que pode reduzir em 52,4% benefício tarifário da GD II em 2027",
+      "summary": "Novo encargo começa a ser aplicado em janeiro para limitar despesas com subsídios da CDE.",
+      "category": "regulacao",
       "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/petrobras-coloca-em-operacao-usina-solar-para-abastecer-refinaria-em-mg/",
-      "publishedAt": "2026-12-07T17:31:22.000Z"
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/08/aneel-aprova-ecr-que-pode-reduzir-em-524-beneficio-tarifario-da-gd-ii-em-2027/",
+      "publishedAt": "2026-12-08T21:07:28.000Z"
     },
     {
       "title": "Calor leva carga do SIN a 108,2 GW em três recordes seguidos",
@@ -84,13 +75,22 @@
       "publishedAt": "2026-12-07T17:52:25.000Z"
     },
     {
-      "title": "EPE estuda limites para uso de baterias e resposta da demanda",
-      "summary": "Thiago Prado, presidente da EPE | Foto: MegaWhat O presidente da Empresa de Pesquisa Energética (EPE), Thiago Prado, avalia que as baterias, as…",
+      "title": "Qair aposta em autoprodução e data centers em estratégia de expansão no Brasil",
+      "summary": "MegaCast Convida: O novo cenário das renováveis: a estratégia da Qair para comercialização e expansão *Conteúdo oferecido pela Qair A ampliação da…",
       "category": "armazenamento",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/planejamento/epe-estuda-limites-para-uso-de-baterias-e-resposta-da-demanda/",
-      "publishedAt": "2026-12-07T18:56:21.000Z"
+      "url": "https://megawhat.uol.com.br/videos/qair-aposta-em-autoproducao-e-data-centers-em-estrategia-de-expansao-no-brasil/",
+      "publishedAt": "2026-12-08T19:30:00.000Z"
+    },
+    {
+      "title": "Assaí utiliza baterias BESS para armazenar energia",
+      "summary": "",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM29ocmF2WkdGLWhQX0JnOEF5V1pZdkR3NENjX19hU0lIQjF2WVgwQ21yd2xURnVCNDJZLW5pY3Bjc2dLNGxPWXBfTC1NMldLencxY1FUdjdaUGdYNjR2eDR2b2VZa094WkpQN3RfNlpVM2hadFNoUTZ1MnBralB2UHMxNEk2OXB0a1d4ZHpxQWNvT1hpLVVQYlR5cmZGR1ZPN3YzZ2E4eExnbWNKaDFScGlrdk5zdkwwcUE?oc=5",
+      "publishedAt": "2026-12-07T15:00:00.000Z"
     }
   ],
   "tariffFlag": {
