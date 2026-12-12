@@ -1,60 +1,96 @@
 {
-  "updatedAt": "2026-12-11T03:07:03.724Z",
+  "updatedAt": "2026-12-12T03:04:57.555Z",
   "ai": false,
   "items": [
     {
-      "title": "Além do payback: o que uma fábrica ucraniana revela sobre o valor da energia solar e do armazenamento",
-      "summary": "A energia solar e o armazenamento em baterias estão ajudando empresas ucranianas a gerenciar os custos com eletricidade e manter a produção…",
+      "title": "Sistema solar reduz em 60% custos de energia de cooperativa agrícola em SP",
+      "summary": "Sistema com 41 módulos fotovoltaicos e geração estimada de 35 MWh por ano beneficia a COOPJUQUI, em Juquitiba (SP), reduz despesas operacionais e…",
+      "category": "precos",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/11/sistema-solar-reduz-em-60-custos-de-energia-de-cooperativa-agricola-em-sp/",
+      "publishedAt": "2026-12-11T17:49:34.000Z"
+    },
+    {
+      "title": "Estados Unidos ultrapassam 300 GW de capacidade solar instalada",
+      "summary": "",
+      "category": "mercado",
+      "region": "INT",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HanNnZEsxekF0WkFvaXNKdGVfWE1kbDU2cGNqODhYZGxKSUJGQ1Fjc2x4eEtybFZzTEF0c3FDZTN0X2otQ05jandzLUl5S3plamJxbFlNVDlxcmpUWDd4SGUxdmFuM1VNck5IZ2ROQQ?oc=5",
+      "publishedAt": "2026-12-11T16:49:38.000Z"
+    },
+    {
+      "title": "Senado aprova crédito rural para cooperativas construírem pequenas usinas solares",
+      "summary": "Texto prevê até R$ 400 milhões em garantias do Fundo Garantidor de Operações (FGO) para viabilizar empréstimos a cooperativas de geração…",
+      "category": "mercado",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/11/senado-aprova-credito-rural-para-cooperativas-construirem-pequenas-usinas-solares/",
+      "publishedAt": "2026-12-11T14:02:11.000Z"
+    },
+    {
+      "title": "Comissão do Senado aprova PL que prevê uso de crédito rural para financiar pequenas usinas solares",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83WFNvWWthUHdEQVoyV1UwZWl5WGZHVXhISnhmclBWZkNRc25NcEV4eGlGUmQ3eEdLT3J4SHJERDQtYmtyR0J0T2h5RzJpZERKV3gwYVBxeXpRNXgyN3dWOTBoMEd5a3N1TmwwNEEwQWJWdWNVUFE?oc=5",
+      "publishedAt": "2026-12-11T11:40:38.000Z"
+    },
+    {
+      "title": "Rystad prevê adição de 159 GW em armazenamento em baterias e 462 GW em energia solar em 2027",
+      "summary": "A Rystad Energy prevê a adição de 159 GW em sistemas de armazenamento em baterias e 462 GW em capacidade solar em todo o mundo em 2027.",
       "category": "armazenamento",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/10/beyond-payback-what-a-ukrainian-factory-reveals-about-the-value-of-solar-and-storage/",
-      "publishedAt": "2026-12-10T10:10:00.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+      "publishedAt": "2026-12-11T09:07:35.000Z"
     },
     {
-      "title": "Geradores solares chilenos acumulam perdas de US$ 5 milhões devido a restrições na rede",
-      "summary": "Restrições na rede que afetam 109 usinas de geração distribuída no Chile, predominantemente solares, limitaram a injeção de energia a 16% de sua…",
+      "title": "Ronma Solar oferece pontos e possibilidade de concorrer a viagens à China em parceria com o Canal Solar",
+      "summary": "",
       "category": "mercado",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/10/chilean-solar-generators-face-5-million-in-losses-from-grid-restrictions/",
-      "publishedAt": "2026-12-10T10:10:00.000Z"
+      "region": "INT",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXlhZ1paSTZvTjZ1cC16cUFQSmFrUHJlUWZXMWZKWHdEVjRNa0taQk5vV0tJcE9ieVV4WlFzUkNzallhNmpuZy1zY0ZiSVBJUEJUaWNMNWxKN2tWMGhtMzJ0RE5nRHRlczFRNk9rZF9DRnBMNkxlVURyWHdZZk5wUjFB?oc=5",
+      "publishedAt": "2026-12-10T17:20:27.000Z"
     },
     {
-      "title": "Brasol soma 33 MWp em usinas solares para o setor de saúde",
-      "summary": "Nos últimos dois anos, a empresa incorporou 19 novos empreendimentos, que adicionaram cerca de 24 MWp à carteira.",
-      "category": "mercado",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/09/brasol-soma-33-mwp-em-usinas-solares-para-o-setor-de-saude/",
-      "publishedAt": "2026-12-09T11:38:54.000Z"
-    },
-    {
-      "title": "EDP descarta expansão em geração distribuída e avalia venda de ativos",
-      "summary": "Sede da EDP A EDP não pretende ampliar sua atuação no segmento de geração distribuída (GD) de energia no Brasil e avalia oportunidades de…",
-      "category": "mercado",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/edp-descarta-expansao-em-geracao-distribuida-e-avalia-venda-de-ativos/",
-      "publishedAt": "2026-12-10T16:20:00.000Z"
-    },
-    {
-      "title": "ONS quer iniciar cortes automáticos de geração distribuída em dezembro",
-      "summary": "Sala de Controle do ONS em Recife | Foto: Divulgação Distribuidoras pedem revisão do cronograma e respaldo da Aneel para implantação do mecanismo,…",
+      "title": "Aneel flexibiliza tarifa horária para geração distribuída até 2045",
+      "summary": "Sede da Agência Nacional de Energia Elétrica (Aneel) / Crédito: Divulgação Os consumidores com geração distribuída enquadrados como GD I poderão…",
       "category": "regulacao",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/distribuicao/ons-cortes-automaticos-geracao-distribuida-3-gw/",
-      "publishedAt": "2026-12-10T13:18:28.000Z"
+      "url": "https://megawhat.uol.com.br/regulacao/aneel-flexibiliza-tarifa-horaria-para-geracao-distribuida-ate-2045/",
+      "publishedAt": "2026-12-11T20:25:31.000Z"
     },
     {
-      "title": "Carros elétricos superam veículos a combustão e híbridos pela primeira vez na China",
-      "summary": "Veículo elétrico faz recarga / Crédito: Pexels Pela primeira vez, o emplacamento de veículos 100% elétricos superou a soma de novos carros a…",
-      "category": "armazenamento",
-      "region": "INT",
+      "title": "Rio Alto e Renobrax desistem de quase 3 GW em projetos de energia solar no Nordeste",
+      "summary": "Solares / Crédito: Engie (Divulgação) A Rio Alto Energia e a Renobrax solicitaram a revogação das autorizações para implantação de 61 usinas…",
+      "category": "regulacao",
+      "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/mercado-energetico/carros-eletricos-superam-veiculos-a-combustao-e-hibridos-pela-primeira-vez-na-china/",
-      "publishedAt": "2026-12-10T13:09:07.000Z"
+      "url": "https://megawhat.uol.com.br/regulacao/rio-alto-e-renobrax-desistem-de-quase-3-gw-em-projetos-de-energia-solar-no-nordeste/",
+      "publishedAt": "2026-12-11T18:51:39.000Z"
+    },
+    {
+      "title": "Energia solar deve se retrair no Brasil pelo 3º ano seguido",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVlfQWFCVEhTV2QxNWxhX2luTy1nMTFTU1kxUk9vbFZvQUtLOXlsRUhEMzNNUWhxT2g1RDNnMW9jTEZ4REh6ZmJoaC13NEFKeS1DWXh6TVNTLUE1T1U3NVNGTjN2cFhXZkNiaHJ0NzhIZUxzZU4tX3dBTVNQbmdGYW9mU0l3T0hiSXdaQUFVZVFSSFd6bFJaRF85RFMzbEFfWWQ5SEVJcWFVeEtuOE1F?oc=5",
+      "publishedAt": "2026-12-11T13:19:44.000Z"
+    },
+    {
+      "title": "Três cobranças recaem sobre quem gera a própria energia, e a conta dos benefícios segue sem fazer",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Portal Solar",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSDNwc3VkbkhKVjk1cU53WE9tZWE3YWhrSmFLMWdHNVBwRklfaExyNFVpSG1MQkR4ZkJVOVRWZnUtTFNOUjhYdmtTX2lYakJ2Z0Q5MjVET1BtZFVNSlhqZUtKTE14dFZvVWUxd0NnMmktY0gzNGk3eF9sVkxPWFdaaXI5dDBHUjN1T3FTVnBQRW1keU41R2UtVk9zZ0RyYndYcWVMNWxHLXZ1ZGtObnNUUDdSMU90S3ZFQ1hOVVRHd2F5ZmZvbkVtaFMyUWdNMThrdllOaU1mcU9ycEdHRnl2TnFYOUtzSzJtWDhV?oc=5",
+      "publishedAt": "2026-12-11T12:07:28.000Z"
     }
   ],
   "tariffFlag": {
