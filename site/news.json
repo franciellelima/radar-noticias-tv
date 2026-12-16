@@ -1,96 +1,96 @@
 {
-  "updatedAt": "2026-12-15T07:25:39.287Z",
+  "updatedAt": "2026-12-16T04:40:56.780Z",
   "ai": false,
   "items": [
     {
-      "title": "Luz para Todos amplia atendimento com sistemas de geração solar em regiões remotas",
-      "summary": "Novos contratos e aditivos preveem atender cerca de 80 mil famílias em 15 estados.",
-      "category": "armazenamento",
+      "title": "Importação de módulos fotovoltaicos cai 41% no Brasil até setembro, aponta Greener",
+      "summary": "País importou 7,65 GWp nos primeiros nove meses de 2026, ante 13,06 GWp no mesmo período de 2025.",
+      "category": "precos",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/14/luz-para-todos-amplia-atendimento-com-sistemas-de-geracao-solar-em-regioes-remotas/",
-      "publishedAt": "2026-12-14T15:19:27.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/15/importacao-de-modulos-fotovoltaicos-cai-41-no-brasil-ate-setembro-aponta-greener/",
+      "publishedAt": "2026-12-15T19:48:27.000Z"
     },
     {
-      "title": "Absolar e The smarter E lançam simulador gratuito de economia com energia solar e baterias",
-      "summary": "Plataforma desenvolvida pela TR Soluções estima o investimento, o prazo de retorno e a autonomia proporcionada pelo armazenamento, considerando…",
-      "category": "armazenamento",
+      "title": "Usina solar de 1,39 MWp vai abastecer rede de eletropostos públicos no Espírito Santo",
+      "summary": "Projeto prevê instalação de pontos de recarga para veículos elétricos na Defensoria Pública e em outras unidades estaduais, utilizando excedentes…",
+      "category": "mercado",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/14/absolar-e-the-smarter-e-lancam-simulador-gratuito-de-economia-com-energia-solar-e-baterias/",
-      "publishedAt": "2026-12-14T15:00:00.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/15/usina-solar-de-139-mwp-vai-abastecer-rede-de-eletropostos-publicos-no-espirito-santo/",
+      "publishedAt": "2026-12-15T14:52:12.000Z"
     },
     {
-      "title": "A próxima evolução das células solares",
-      "summary": "Apesar das condições adversas de mercado e das discussões sobre a chegada da tecnologia tandem de perovskita ao mercado, fabricantes de células e…",
-      "category": "tecnologia",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/14/the-next-evolution-for-solar-cells/",
-      "publishedAt": "2026-12-14T10:22:00.000Z"
-    },
-    {
-      "title": "Casa de acolhimento a mulheres em situação de violência recebe doação de sistema de energia solar",
+      "title": "Cemig prevê reduzir investimentos em geração distribuída em 46% em 2027",
       "summary": "",
       "category": "mercado",
       "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ad3pYNVk4ajhsX0VnMEpnRmFpS0U1blhzYWdiWFVHNERKODh5ZFc0OUxma3FDLS1hbDF3VWpvSkdOS1ItU3JCOGRvbG8xamVtOW1US2dfNGFDdl9hWXQyN2dLN2ZtWUZRYUNJSDhjSERNOXRf?oc=5",
-      "publishedAt": "2026-12-13T13:00:32.000Z"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjNhb2VxZ0tYTk44RFdGdm1DTkhjNUJ2cVBCX0ZyNzRfQmNiX19GakM2YWtJd3N5R2p3QmNjTkdaa0lDSnVtSFNSc3BjbzZ3UEhwUnUycTVCU1hhQ05xTE95Uk1rSmJiM0JfR0RVaUo3eHBrX2ZrVndvQm1PV1FMZHZEaXprUkk?oc=5",
+      "publishedAt": "2026-12-15T11:20:14.000Z"
     },
     {
-      "title": "Elera usa drones e IA para detectar falhas em usinas solares",
+      "title": "China Huaneng conclui projeto demonstrativo híbrido eólico-solar offshore resistente a tufões",
+      "summary": "A instalação fotovoltaica offshore fixa de 600 kW conta com 960 módulos bifaciais de vidro duplo e deverá gerar 800 MWh por ano.",
+      "category": "mercado",
+      "region": "INT",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/15/china-huaneng-completes-typhoon-resistant-offshore-wind-solar-demonstration-project/",
+      "publishedAt": "2026-12-15T10:20:00.000Z"
+    },
+    {
+      "title": "Como energia solar e baterias transformaram uma comunidade isolada na Amazônia",
+      "summary": "MegaWhat Visita a Vila Restauração, no Acre *Conteúdo oferecido pela Energisa O acesso à energia elétrica durante 24 horas por dia transformou a…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/videos/como-energia-solar-e-baterias-transformaram-uma-comunidade-isolada-na-amazonia/",
+      "publishedAt": "2026-12-15T12:30:40.000Z"
+    },
+    {
+      "title": "ANEEL dá prazo para consumidores regularizarem sistemas à revelia",
+      "summary": "",
+      "category": "regulacao",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WTVFFa2ZLaHBqX2NwWE5qYTl3NWJvY2gweGt6RElUVHFtVW1qVDhkeGd3YWx4UDBwMmpIdUZnYXdvQ2tiUmdUR2RQZEdibUxzOXJNZHdMeVp4NmlYNExia0FSb2xkN0RnUDZ1c0MyU0hVM2c?oc=5",
+      "publishedAt": "2026-12-15T20:23:12.000Z"
+    },
+    {
+      "title": "Após saída da SolarEdge do Brasil, Ecori anuncia campanha especial de equipamentos da marca",
       "summary": "",
       "category": "mercado",
       "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY3lWdFNUQ09pQ09aMVI4WXlsYTNqbElmMEtXUERLVk5SNTYxa3NITks5cDJYcE1OZkc0LWp2UUxfNlJvd2xsNXdnQ3ZTcHFKWnJqOWlKZHQyN29YTFAyNGRQTEQzcDhLZWdIdGMzU3V5ekZPcEE?oc=5",
-      "publishedAt": "2026-12-12T17:00:29.000Z"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rNllLMVJ6WnFsdW9qT1VnV0pkcm9ENDM4eDN2TWUxV2JhRHlaTkpsaVRfX0ExTWlTSktFSVVmN05RWFkxLWZ1WnhOUGhpTkRkRVY0VVA3MUdleHhHR21jNUt3RWhzVmNncU5jSHpZaXYzZWxBN1BkUVRteG4xMzg?oc=5",
+      "publishedAt": "2026-12-15T17:42:32.000Z"
     },
     {
-      "title": "Categoria: Mercado & Investimentos - Página 372 de 372",
+      "title": "Lula defende energia limpa em discurso na Cúpula do G20",
       "summary": "",
       "category": "mercado",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU3pBQU1jSkFxY0FiMUswdlZ1WDM1QlhYemZrcmNJVFdEdlA1ZV9WX0k3WmcwWDN0TE5SQWRWejByc3BSdjFvekRsQWdGNDRHRVFOREsyY2dNdU1PWGhMSXU4aDJXaDBDUDdoTXFfczJaNGk5a3hRaW94SE1XSk45MQ?oc=5",
-      "publishedAt": "2026-12-15T02:35:50.000Z"
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzlnSnU0cFZGSlo2Q2NBVFFVR3YtTmhGMEFQVU9ad1JDZzlTTEdpRmh0Y0R5MlhWNkhPVk9lMldLanR2bGVUT0NTaHEwVkRDTHNDNUNyeVlhUGdhNmRoS1VwMFRLc2thQW5XNEtsNlhHVDlJTmFBaWhtczlGQkNWX0ZHRUluMklsQTlpeU80OHBQNTdKbEdYbzd3alRtMm5xM3pmQmptZVA?oc=5",
+      "publishedAt": "2026-12-15T20:59:40.000Z"
     },
     {
-      "title": "Dois cabos, mais negócios: a nova geração de carregadores que une praticidade, tecnologia e rentabilidade na mobilidade",
-      "summary": "",
-      "category": "tecnologia",
-      "region": "BR",
-      "source": "Portal Solar",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMF9DTUZadWp3T1U4VTJIZUtBSnNTeHNaNTVidm1CdllsbE1jb2tiMW5JZmxHWmt2cVZMTzhJcmpKeUNINnpFNGRTV0xfZWRjTUZybzIybUN2U0ZjdjIwcVl2anppemhmYVlqaUY3b2kwVDRERk9rNk8zVThjZ1lSQjNIYVQ2SmYxOW40bmJvTlIwcXF2bi03bkVDbTk3OFpKWEFfa3k2VV9jTS1qWHpMdTRfcVFDbGkzSUE0YkdzTzYxQWk1elNpUEswLXdRMnZQa1VPWDFkbGFqbEFKNndsS3h4QkpacTBpcElsTnFfY192UUdEM0FrNWZnMlBHYnBOZzBfMlA4V0JFNUNubVVGTA?oc=5",
-      "publishedAt": "2026-12-12T09:00:23.000Z"
-    },
-    {
-      "title": "Abertura do mercado livre e curtailment podem ampliar judicialização no setor elétrico",
-      "summary": "Vitor Ferreira Alves de Brito, sócio do Bermudes Advogados *Conteúdo oferecido por Bermudes Advogados A abertura do mercado livre de energia, os…",
-      "category": "mercado",
+      "title": "Aneel dá aval para ONS iniciar cortes automáticos na GD",
+      "summary": "Sala de Controle do ONS em Recife | Foto: Divulgação A área técnica da Agência Nacional de Energia Elétrica (Aneel) deu aval nesta terça-feira, 15…",
+      "category": "regulacao",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/videos/abertura-do-mercado-livre-e-curtailment-podem-ampliar-judicializacao-no-setor-eletrico/",
-      "publishedAt": "2026-12-14T20:12:07.000Z"
+      "url": "https://megawhat.uol.com.br/geracao/micro-e-minigeracao-distribuida/aneel-da-aval-para-ons-iniciar-cortes-automaticos-na-gd/",
+      "publishedAt": "2026-12-15T19:37:57.000Z"
     },
     {
-      "title": "Indústria pede que Congresso rejeite PLs das Baterias e das Térmicas",
-      "summary": "Consumo de energia na indústria e Resposta da Demanda / Crédito: CCEE (Divulgação) O movimento União pela Energia, que reúne 75 entidades…",
+      "title": "Danilo Forte altera PL das baterias novamente e recua em curtailment e adicionalidade",
+      "summary": "Deputado federal Danilo Forte (PP-CE) O deputado federal Danilo Forte (PP-CE) apresentou dois novos substitutivos ao projeto de lei (PL)…",
       "category": "armazenamento",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/politica-energetica/industria-pede-que-congresso-rejeite-pls-das-baterias-e-das-termicas/",
-      "publishedAt": "2026-12-14T18:59:58.000Z"
-    },
-    {
-      "title": "Tecnogera desiste de cautelar sobre lance de R$ 1 no leilão de baterias",
-      "summary": "Baterias alinhadas no Deserto do Atacama | Crédito: Atlas Renewable Energy (Divulgação) A Tecnogera desistiu do pedido de medida cautelar…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/armazenamento/tecnogera-desiste-de-cautelar-sobre-lance-de-r-1-no-leilao-de-baterias/",
-      "publishedAt": "2026-12-14T14:31:01.000Z"
+      "url": "https://megawhat.uol.com.br/economia-e-politica/congresso/danilo-forte-altera-pl-das-baterias-novamente-e-recua-em-curtailment-e-adicionalidade/",
+      "publishedAt": "2026-12-15T17:39:16.000Z"
     }
   ],
   "tariffFlag": {
