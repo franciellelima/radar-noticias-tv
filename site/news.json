@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-16T04:40:56.780Z",
+  "updatedAt": "2026-12-16T19:49:29.620Z",
   "ai": false,
   "items": [
+    {
+      "title": "Pesquisa brasileira aprimora eficiência e reprodutibilidade de células solares de perovskita",
+      "summary": "Estratégia desenvolvida por pesquisadores da Unicamp e do Centro de Inovação em Novas Energias (CINE) utiliza monocamadas moleculares de poucos…",
+      "category": "tecnologia",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/16/pesquisa-brasileira-aprimora-eficiencia-e-reprodutibilidade-de-celulas-solares-de-perovskita/",
+      "publishedAt": "2026-12-16T16:03:22.000Z"
+    },
+    {
+      "title": "Quanto economizar com energia solar e baterias? Novo simulador promete responder isso em um minuto",
+      "summary": "",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVHdSU2tMR1E0cVVEcDJTQXN0cS0xU3U5c0F2UlFWWVp1TXk3bWg3Y0g1Wnk4eXBOQURCUHJSY2ZZT3U1dDhFeFRWSHd2SkstWTVIMXNiQmI2X19OajlhN1hfd0l5ZUlVZVJ0S0wtMjE4ZzBWUVlzY216M1IxaHdUR0lyQTBRdw?oc=5",
+      "publishedAt": "2026-12-16T15:37:20.000Z"
+    },
+    {
+      "title": "TCL Solar supera 1 GW em vendas de módulos fotovoltaicos no Brasil",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZSkVRV1lfNEpUeEIzeHBkaElxcG85SGYwU05WX0QtNW0yRWdMdUd1LUJDNkt5d0toZEVxRnlvdmMtdHhUQ2pRdE00Rlh4bGM5MmU2Y0lDUmc5UEh3ZnlpZWFmc2pkS3JoVFNjZEhUVTQtYURSYUc0?oc=5",
+      "publishedAt": "2026-12-16T13:40:59.000Z"
+    },
+    {
+      "title": "Aneel altera regras da geração distribuída e estabelece prazo para regularização de sistemas solares",
+      "summary": "Resolução nº 1.191/2026 modifica critérios de potência instalada, fiscalização e conexão à rede; norma também restringe a injeção de energia…",
+      "category": "regulacao",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/16/aneel-altera-regras-da-geracao-distribuida-e-estabelece-prazo-para-regularizacao-de-sistemas-solares/",
+      "publishedAt": "2026-12-16T12:25:47.000Z"
+    },
     {
       "title": "Importação de módulos fotovoltaicos cai 41% no Brasil até setembro, aponta Greener",
       "summary": "País importou 7,65 GWp nos primeiros nove meses de 2026, ante 13,06 GWp no mesmo período de 2025.",
@@ -10,15 +46,6 @@
       "source": "PV Magazine Brasil",
       "url": "https://www.pv-magazine-brasil.com/2026/12/15/importacao-de-modulos-fotovoltaicos-cai-41-no-brasil-ate-setembro-aponta-greener/",
       "publishedAt": "2026-12-15T19:48:27.000Z"
-    },
-    {
-      "title": "Usina solar de 1,39 MWp vai abastecer rede de eletropostos públicos no Espírito Santo",
-      "summary": "Projeto prevê instalação de pontos de recarga para veículos elétricos na Defensoria Pública e em outras unidades estaduais, utilizando excedentes…",
-      "category": "mercado",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/15/usina-solar-de-139-mwp-vai-abastecer-rede-de-eletropostos-publicos-no-espirito-santo/",
-      "publishedAt": "2026-12-15T14:52:12.000Z"
     },
     {
       "title": "Cemig prevê reduzir investimentos em geração distribuída em 46% em 2027",
@@ -30,40 +57,13 @@
       "publishedAt": "2026-12-15T11:20:14.000Z"
     },
     {
-      "title": "China Huaneng conclui projeto demonstrativo híbrido eólico-solar offshore resistente a tufões",
-      "summary": "A instalação fotovoltaica offshore fixa de 600 kW conta com 960 módulos bifaciais de vidro duplo e deverá gerar 800 MWh por ano.",
-      "category": "mercado",
-      "region": "INT",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/15/china-huaneng-completes-typhoon-resistant-offshore-wind-solar-demonstration-project/",
-      "publishedAt": "2026-12-15T10:20:00.000Z"
-    },
-    {
-      "title": "Como energia solar e baterias transformaram uma comunidade isolada na Amazônia",
-      "summary": "MegaWhat Visita a Vila Restauração, no Acre *Conteúdo oferecido pela Energisa O acesso à energia elétrica durante 24 horas por dia transformou a…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/videos/como-energia-solar-e-baterias-transformaram-uma-comunidade-isolada-na-amazonia/",
-      "publishedAt": "2026-12-15T12:30:40.000Z"
-    },
-    {
-      "title": "ANEEL dá prazo para consumidores regularizarem sistemas à revelia",
-      "summary": "",
+      "title": "Carteira de eólicas offshore encolhe mais 7,4 GW no Ibama",
+      "summary": "Eólica offshore A carteira de projetos de geração de energia eólica offshore em licenciamento ambiental no Brasil encolheu 7,4 GW entre fevereiro…",
       "category": "regulacao",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WTVFFa2ZLaHBqX2NwWE5qYTl3NWJvY2gweGt6RElUVHFtVW1qVDhkeGd3YWx4UDBwMmpIdUZnYXdvQ2tiUmdUR2RQZEdibUxzOXJNZHdMeVp4NmlYNExia0FSb2xkN0RnUDZ1c0MyU0hVM2c?oc=5",
-      "publishedAt": "2026-12-15T20:23:12.000Z"
-    },
-    {
-      "title": "Após saída da SolarEdge do Brasil, Ecori anuncia campanha especial de equipamentos da marca",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rNllLMVJ6WnFsdW9qT1VnV0pkcm9ENDM4eDN2TWUxV2JhRHlaTkpsaVRfX0ExTWlTSktFSVVmN05RWFkxLWZ1WnhOUGhpTkRkRVY0VVA3MUdleHhHR21jNUt3RWhzVmNncU5jSHpZaXYzZWxBN1BkUVRteG4xMzg?oc=5",
-      "publishedAt": "2026-12-15T17:42:32.000Z"
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/politica-energetica/carteira-de-eolicas-offshore-encolhe-mais-74-gw-no-ibama/",
+      "publishedAt": "2026-12-16T17:34:13.000Z"
     },
     {
       "title": "Lula defende energia limpa em discurso na Cúpula do G20",
@@ -73,24 +73,6 @@
       "source": "CanalEnergia",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzlnSnU0cFZGSlo2Q2NBVFFVR3YtTmhGMEFQVU9ad1JDZzlTTEdpRmh0Y0R5MlhWNkhPVk9lMldLanR2bGVUT0NTaHEwVkRDTHNDNUNyeVlhUGdhNmRoS1VwMFRLc2thQW5XNEtsNlhHVDlJTmFBaWhtczlGQkNWX0ZHRUluMklsQTlpeU80OHBQNTdKbEdYbzd3alRtMm5xM3pmQmptZVA?oc=5",
       "publishedAt": "2026-12-15T20:59:40.000Z"
-    },
-    {
-      "title": "Aneel dá aval para ONS iniciar cortes automáticos na GD",
-      "summary": "Sala de Controle do ONS em Recife | Foto: Divulgação A área técnica da Agência Nacional de Energia Elétrica (Aneel) deu aval nesta terça-feira, 15…",
-      "category": "regulacao",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/geracao/micro-e-minigeracao-distribuida/aneel-da-aval-para-ons-iniciar-cortes-automaticos-na-gd/",
-      "publishedAt": "2026-12-15T19:37:57.000Z"
-    },
-    {
-      "title": "Danilo Forte altera PL das baterias novamente e recua em curtailment e adicionalidade",
-      "summary": "Deputado federal Danilo Forte (PP-CE) O deputado federal Danilo Forte (PP-CE) apresentou dois novos substitutivos ao projeto de lei (PL)…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/economia-e-politica/congresso/danilo-forte-altera-pl-das-baterias-novamente-e-recua-em-curtailment-e-adicionalidade/",
-      "publishedAt": "2026-12-15T17:39:16.000Z"
     }
   ],
   "tariffFlag": {
