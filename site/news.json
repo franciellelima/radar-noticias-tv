@@ -1,15 +1,42 @@
 {
-  "updatedAt": "2026-12-17T01:19:45.606Z",
+  "updatedAt": "2026-12-17T16:20:35.804Z",
   "ai": false,
   "items": [
     {
-      "title": "Pesquisa brasileira aprimora eficiência e reprodutibilidade de células solares de perovskita",
-      "summary": "Estratégia desenvolvida por pesquisadores da Unicamp e do Centro de Inovação em Novas Energias (CINE) utiliza monocamadas moleculares de poucos…",
-      "category": "tecnologia",
+      "title": "Retrospectiva 2026: pesquisa brasileira avança em baterias, perovskitas e novas aplicações solares",
+      "summary": "Universidades, centros de pesquisa e instituições de inovação desenvolveram estudos, protótipos e soluções experimentais em armazenamento,…",
+      "category": "armazenamento",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/16/pesquisa-brasileira-aprimora-eficiencia-e-reprodutibilidade-de-celulas-solares-de-perovskita/",
-      "publishedAt": "2026-12-16T16:03:22.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/17/retrospectiva-2026-pesquisa-brasileira-avanca-em-baterias-perovskitas-e-novas-aplicacoes-solares/",
+      "publishedAt": "2026-12-17T15:23:51.000Z"
+    },
+    {
+      "title": "Energia solar e baterias viabilizam fábrica de açaí em comunidade ribeirinha no Amazonas",
+      "summary": "Microrrede isolada de 49,6 kWp e armazenamento de 165 kWh atende unidade de beneficiamento e estruturas comunitárias em Beruri (AM).",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/17/energia-solar-e-baterias-viabilizam-fabrica-de-acai-em-comunidade-ribeirinha-no-amazonas/",
+      "publishedAt": "2026-12-17T14:09:09.000Z"
+    },
+    {
+      "title": "Além do datasheet: como identificar perdas ocultas antes de escolher um módulo fotovoltaico?",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzQXJ0V3VxMTdYbjVrdWJldF9zQUNPXzYzMkZVNW5hTUJxSU00WnlOcVBmMUxiVnBOWmxydjZPZmRjN0FSSHhyM1NoTFZ4UmRsWDgwaUszNEw0UG1jaWpRQWh4OTlGaGRrOGVZXzY5anFoOG42ZTF4M3B2dE5BQQ?oc=5",
+      "publishedAt": "2026-12-17T13:38:16.000Z"
+    },
+    {
+      "title": "CEITEC instala equipamentos para fabricar semicondutores destinados a inversores solares e veículos elétricos",
+      "summary": "Estatal prepara produção de transistores Mosfet de 1.200 V e diodos de potência em carbeto de silício (SiC).",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/17/ceitec-instala-equipamentos-para-fabricar-semicondutores-destinados-a-inversores-solares-e-veiculos-eletricos/",
+      "publishedAt": "2026-12-17T12:35:27.000Z"
     },
     {
       "title": "Quanto economizar com energia solar e baterias? Novo simulador promete responder isso em um minuto",
@@ -30,49 +57,31 @@
       "publishedAt": "2026-12-16T13:40:59.000Z"
     },
     {
-      "title": "Aneel altera regras da geração distribuída e estabelece prazo para regularização de sistemas solares",
-      "summary": "Resolução nº 1.191/2026 modifica critérios de potência instalada, fiscalização e conexão à rede; norma também restringe a injeção de energia…",
-      "category": "regulacao",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/16/aneel-altera-regras-da-geracao-distribuida-e-estabelece-prazo-para-regularizacao-de-sistemas-solares/",
-      "publishedAt": "2026-12-16T12:25:47.000Z"
-    },
-    {
-      "title": "Importação de módulos fotovoltaicos cai 41% no Brasil até setembro, aponta Greener",
-      "summary": "País importou 7,65 GWp nos primeiros nove meses de 2026, ante 13,06 GWp no mesmo período de 2025.",
-      "category": "precos",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/15/importacao-de-modulos-fotovoltaicos-cai-41-no-brasil-ate-setembro-aponta-greener/",
-      "publishedAt": "2026-12-15T19:48:27.000Z"
-    },
-    {
-      "title": "Quando um fabricante sai do Brasil, quem responde pela garantia dos equipamentos?",
-      "summary": "",
+      "title": "ONS dá mais prazo para distribuidoras implantarem cortes na GD",
+      "summary": "Usina Solar | Foto: Marcos Santos / USP Imagens O Operador Nacional do Sistema Elétrico (ONS) ampliou os prazos para que as distribuidoras de…",
       "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04QWtTdDNvcWlGazNSY3BqTk14WHU1MUlwUXZuOE93QVl6NUxWNlE0X2t5ZkRmaWFZLVI4QmZ4dXg3WDdxSkFNTUZ3MzBaek9mcUhxODJ0aXZVWkE3VF9JZWx2WHZISU9MbnlZS2dFMHhOaHhiR0E?oc=5",
-      "publishedAt": "2026-12-16T19:45:38.000Z"
-    },
-    {
-      "title": "Carteira de eólicas offshore encolhe mais 7,4 GW no Ibama",
-      "summary": "Eólica offshore A carteira de projetos de geração de energia eólica offshore em licenciamento ambiental no Brasil encolheu 7,4 GW entre fevereiro…",
-      "category": "regulacao",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/politica-energetica/carteira-de-eolicas-offshore-encolhe-mais-74-gw-no-ibama/",
-      "publishedAt": "2026-12-16T17:34:13.000Z"
+      "url": "https://megawhat.uol.com.br/operacao/ons-da-mais-prazo-para-distribuidoras-implantarem-cortes-na-gd/",
+      "publishedAt": "2026-12-17T15:23:18.000Z"
     },
     {
-      "title": "Lula defende energia limpa em discurso na Cúpula do G20",
-      "summary": "",
-      "category": "mercado",
+      "title": "Licenciamento ambiental pode ser desafio para baterias vencedoras do LRCap",
+      "summary": "Baterias associadas a painéis solares A Empresa de Pesquisa Energética (EPE) avalia que o licenciamento ambiental pode representar um desafio para…",
+      "category": "armazenamento",
       "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzlnSnU0cFZGSlo2Q2NBVFFVR3YtTmhGMEFQVU9ad1JDZzlTTEdpRmh0Y0R5MlhWNkhPVk9lMldLanR2bGVUT0NTaHEwVkRDTHNDNUNyeVlhUGdhNmRoS1VwMFRLc2thQW5XNEtsNlhHVDlJTmFBaWhtczlGQkNWX0ZHRUluMklsQTlpeU80OHBQNTdKbEdYbzd3alRtMm5xM3pmQmptZVA?oc=5",
-      "publishedAt": "2026-12-15T20:59:40.000Z"
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/armazenamento/licenciamento-ambiental-pode-ser-desafio-para-baterias-vencedoras-do-lrcap/",
+      "publishedAt": "2026-12-17T12:38:51.000Z"
+    },
+    {
+      "title": "Câmara aprova PL 3.716 sem ampliar ressarcimento do curtailment",
+      "summary": "Plenário da Câmara / Crédito: Pablo Valadares A Câmara dos Deputados aprovou na noite de ontem, 16 de dezembro, o projeto de lei (PL) 3.716/2026…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/economia-e-politica/congresso/camara-aprova-pl-3-716-sem-ampliar-ressarcimento-do-curtailment/",
+      "publishedAt": "2026-12-17T11:36:19.000Z"
     }
   ],
   "tariffFlag": {
