@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:20:35.804Z",
+  "updatedAt": "2026-12-17T21:53:02.553Z",
   "ai": false,
   "items": [
     {
@@ -57,31 +57,31 @@
       "publishedAt": "2026-12-16T13:40:59.000Z"
     },
     {
-      "title": "ONS dá mais prazo para distribuidoras implantarem cortes na GD",
-      "summary": "Usina Solar | Foto: Marcos Santos / USP Imagens O Operador Nacional do Sistema Elétrico (ONS) ampliou os prazos para que as distribuidoras de…",
+      "title": "MME abre consulta pública sobre registro de emissões do sistema elétrico",
+      "summary": "Projetos de usinas solares e eólicas e a transmissão / Crédito: ThinkStock O Ministério de Minas e Energia (MME), em portaria interministerial…",
+      "category": "regulacao",
+      "region": "BR",
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/politica-energetica/mme-abre-consulta-publica-sobre-registro-de-emissoes-do-sistema-eletrico/",
+      "publishedAt": "2026-12-17T20:20:02.000Z"
+    },
+    {
+      "title": "Curtailment, baterias e novos investimentos: o que esperar do mercado elétrico brasileiro nos próximos anos",
+      "summary": "*Conteúdo oferecido pela Aurora Energy Research Por:* Rodrigo Borges, Matheus Dias e Julia Alves Stehmman O setor elétrico brasileiro encerra 2026…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/conteudo-de-marca/coluna-aurora/curtailment-baterias-e-novos-investimentos-o-que-esperar-do-mercado-eletrico-brasileiro-nos-proximos-anos/",
+      "publishedAt": "2026-12-17T18:58:34.000Z"
+    },
+    {
+      "title": "Verão do El Niño deve favorecer hídricas no Sul e Sudeste, e eólica no Nordeste",
+      "summary": "Energia Renovável / Crédito: Kenueone (Pixabay) O verão com o El Niño deve ser de chuvas acima da média no Sul e Sudeste nos meses de janeiro e…",
       "category": "mercado",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/operacao/ons-da-mais-prazo-para-distribuidoras-implantarem-cortes-na-gd/",
-      "publishedAt": "2026-12-17T15:23:18.000Z"
-    },
-    {
-      "title": "Licenciamento ambiental pode ser desafio para baterias vencedoras do LRCap",
-      "summary": "Baterias associadas a painéis solares A Empresa de Pesquisa Energética (EPE) avalia que o licenciamento ambiental pode representar um desafio para…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/armazenamento/licenciamento-ambiental-pode-ser-desafio-para-baterias-vencedoras-do-lrcap/",
-      "publishedAt": "2026-12-17T12:38:51.000Z"
-    },
-    {
-      "title": "Câmara aprova PL 3.716 sem ampliar ressarcimento do curtailment",
-      "summary": "Plenário da Câmara / Crédito: Pablo Valadares A Câmara dos Deputados aprovou na noite de ontem, 16 de dezembro, o projeto de lei (PL) 3.716/2026…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/economia-e-politica/congresso/camara-aprova-pl-3-716-sem-ampliar-ressarcimento-do-curtailment/",
-      "publishedAt": "2026-12-17T11:36:19.000Z"
+      "url": "https://megawhat.uol.com.br/geracao/verao-do-el-nino-deve-favorecer-hidricas-no-sul-e-sudeste-e-eolica-no-nordeste/",
+      "publishedAt": "2026-12-17T16:35:26.000Z"
     }
   ],
   "tariffFlag": {
