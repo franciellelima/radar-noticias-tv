@@ -1,24 +1,42 @@
 {
-  "updatedAt": "2026-12-18T16:06:15.842Z",
+  "updatedAt": "2026-12-18T21:41:50.515Z",
   "ai": false,
   "items": [
     {
-      "title": "Como a IA tem sido usada para reduzir furtos em usinas solares?",
+      "title": "Aldo Solar conquista selo Pró-Ética após quatro anos de construção de seu programa de integridade",
       "summary": "",
       "category": "mercado",
       "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ1ZpTFVpS3F0NzlCTlJVX2E2cFlQX1JKS0pqTGNWN29PU0JnUHREUkdJMjBzZERKUU0tRmVDdnpWZDd5V2R5Yl9aWElCeU9yTEo0amoyTXZraHRIeVNWb3lEQjlsb3B4UWVyaDFR?oc=5",
-      "publishedAt": "2026-12-18T15:35:26.000Z"
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0LVNETWdqemVlV200Y2dpTWdmSHN2Q1hnSGxQal81QzY2aUtHWHJ3X2NkeThPYjQ0eXh0MktvWkRFNVhUcGc0RTFRTnItMEl6X0h3bWtKU0JqcW1VN2phYXVsRkhHNlNkbnZoZXNHaw?oc=5",
+      "publishedAt": "2026-12-18T18:57:57.000Z"
     },
     {
-      "title": "E se o Brasil ficasse um dia sem geração distribuída?",
+      "title": "ONS define regras para corte automático de minigeração distribuída em casos críticos",
       "summary": "",
-      "category": "mercado",
+      "category": "regulacao",
       "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIQTd5aW1CaFhqS3ZZM1NXamRNU3ZPcFhyZEVJMnhGRTJGb3prZ0oyWkMzZ25CRnd0Q1BOVG5mWmhQQTJTTC1BNUJYVGhEdWUwQ2VyUW00VVdzQXJMWkh1TmZfVFVQdVdyZ2pfdA?oc=5",
-      "publishedAt": "2026-12-18T14:53:45.000Z"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHJ4dU0wZ0tXblB4dmVTVmxQdnBDZjlUUWRadVQ3UzNwcDdIblZDNmpMSWlFZmk4YmFKZ1VLNEZYSHNnOTVMTWhzV2twT2hCQU9YdzZjUVdkWHdsd0N6VEc5SmVXR29vbDRZVENrT0lURVlVakhkX2VZSHpfSFVLSW9fUWo?oc=5",
+      "publishedAt": "2026-12-18T17:56:10.000Z"
+    },
+    {
+      "title": "Felicity Solar destaca inteligência artificial e armazenamento de energia em encontro com integradores",
+      "summary": "",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHItMlZTRHkwTmJUZTJ1TmNOWEttQUgwbHQzU0h6X2RqbUFzVTlZcjhOejk0RElqSUxhaVVHR2tzZW1yVWgzVkVNcXVHLTdNejhqaFNSQThrNjlXR0FaZEdnMVBzQk9ZdS1nRWRTdFVNdFlYZFdxRzB2bXJIYUF2TW9yVkxJdWxud25nZFJSQ09kc2ZDejB5QVM4VQ?oc=5",
+      "publishedAt": "2026-12-18T17:43:27.000Z"
+    },
+    {
+      "title": "Ônibus elétrico da UFSC completa 10 anos com mais de 180 mil km rodados movidos a energia solar",
+      "summary": "Primeiro ônibus 100% elétrico do país abastecido exclusivamente por energia solar já realizou cerca de 50 mil embarques, e suas baterias originais…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/18/onibus-eletrico-da-ufsc-completa-10-anos-com-mais-de-180-mil-km-rodados-movidos-a-energia-solar/",
+      "publishedAt": "2026-12-18T17:08:22.000Z"
     },
     {
       "title": "Preços de módulos solares chineses permanecem estáveis apesar da queda nos preços de células e wafers",
@@ -39,15 +57,6 @@
       "publishedAt": "2026-12-18T10:05:14.000Z"
     },
     {
-      "title": "O mercado de baterias em usinas solares sujeitas a cortes de geração no Japão",
-      "summary": "A Kyushu Electric Power anunciou que ajudará proprietários de usinas solares beneficiadas por tarifas feed-in (FIT) a migrar para o regime de…",
-      "category": "armazenamento",
-      "region": "INT",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/18/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar/",
-      "publishedAt": "2026-12-18T10:00:27.000Z"
-    },
-    {
       "title": "Prever o tempo é também prever a geração de energia solar",
       "summary": "",
       "category": "mercado",
@@ -57,13 +66,13 @@
       "publishedAt": "2026-12-18T09:05:07.000Z"
     },
     {
-      "title": "Além do datasheet: como identificar perdas ocultas antes de escolher um módulo fotovoltaico?",
-      "summary": "",
-      "category": "mercado",
+      "title": "Kroma inicia operação comercial de complexo solar em Pernambuco",
+      "summary": "Complexo Solar Colinas/Kroma Energia A Kroma Energia recebeu aval da Agência Nacional de Energia Elétrica (Aneel) para iniciar a operação…",
+      "category": "regulacao",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzQXJ0V3VxMTdYbjVrdWJldF9zQUNPXzYzMkZVNW5hTUJxSU00WnlOcVBmMUxiVnBOWmxydjZPZmRjN0FSSHhyM1NoTFZ4UmRsWDgwaUszNEw0UG1jaWpRQWh4OTlGaGRrOGVZXzY5anFoOG42ZTF4M3B2dE5BQQ?oc=5",
-      "publishedAt": "2026-12-17T13:38:16.000Z"
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/destaques-do-diario/kroma-inicia-operacao-comercial-de-complexo-solar-em-pernambuco/",
+      "publishedAt": "2026-12-18T18:21:48.000Z"
     },
     {
       "title": "Aneel libera 102,6 MW solares em Pernambuco",
@@ -73,24 +82,6 @@
       "source": "CanalEnergia",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnhPT2NWUTdoclRtM191WXlJSU9WM1A4LTFPbXV2d09oY0lPN01Tb0Fnd2VhVWUtOWtzVDA5WFlvMUpQaGJzYnFlN0RoTjJQbXlLaXp2VVRJYnRsR1pQTktCSnFOaFQ2a0ROQWoxY0hzdU5qYzNabXVzbjV1ZmhfVEhBVERyYjZTZFZ6ZUs2N1RQc2JSbjFZ?oc=5",
       "publishedAt": "2026-12-18T16:02:23.000Z"
-    },
-    {
-      "title": "Geradoras conseguem liminares para não pagar multas do apagão de 2023",
-      "summary": "Falta de energia | Foto: Pixabay Nos últimos dias, diversas geradoras de energia renovável conseguiram decisões liminares para suspender a…",
-      "category": "regulacao",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/geracao/geradoras-conseguem-liminares-para-nao-pagar-multas-do-apagao-de-2023/",
-      "publishedAt": "2026-12-18T11:00:00.000Z"
-    },
-    {
-      "title": "MME abre consulta pública sobre registro de emissões do sistema elétrico",
-      "summary": "Projetos de usinas solares e eólicas e a transmissão / Crédito: ThinkStock O Ministério de Minas e Energia (MME), em portaria interministerial…",
-      "category": "regulacao",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/politica-energetica/mme-abre-consulta-publica-sobre-registro-de-emissoes-do-sistema-eletrico/",
-      "publishedAt": "2026-12-17T20:20:02.000Z"
     }
   ],
   "tariffFlag": {
