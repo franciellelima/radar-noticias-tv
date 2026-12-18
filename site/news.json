@@ -1,24 +1,60 @@
 {
-  "updatedAt": "2026-12-18T01:17:23.695Z",
+  "updatedAt": "2026-12-18T16:06:15.842Z",
   "ai": false,
   "items": [
     {
-      "title": "Retrospectiva 2026: pesquisa brasileira avança em baterias, perovskitas e novas aplicações solares",
-      "summary": "Universidades, centros de pesquisa e instituições de inovação desenvolveram estudos, protótipos e soluções experimentais em armazenamento,…",
-      "category": "armazenamento",
+      "title": "Como a IA tem sido usada para reduzir furtos em usinas solares?",
+      "summary": "",
+      "category": "mercado",
       "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/17/retrospectiva-2026-pesquisa-brasileira-avanca-em-baterias-perovskitas-e-novas-aplicacoes-solares/",
-      "publishedAt": "2026-12-17T15:23:51.000Z"
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ1ZpTFVpS3F0NzlCTlJVX2E2cFlQX1JKS0pqTGNWN29PU0JnUHREUkdJMjBzZERKUU0tRmVDdnpWZDd5V2R5Yl9aWElCeU9yTEo0amoyTXZraHRIeVNWb3lEQjlsb3B4UWVyaDFR?oc=5",
+      "publishedAt": "2026-12-18T15:35:26.000Z"
     },
     {
-      "title": "Energia solar e baterias viabilizam fábrica de açaí em comunidade ribeirinha no Amazonas",
-      "summary": "Microrrede isolada de 49,6 kWp e armazenamento de 165 kWh atende unidade de beneficiamento e estruturas comunitárias em Beruri (AM).",
-      "category": "armazenamento",
+      "title": "E se o Brasil ficasse um dia sem geração distribuída?",
+      "summary": "",
+      "category": "mercado",
       "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIQTd5aW1CaFhqS3ZZM1NXamRNU3ZPcFhyZEVJMnhGRTJGb3prZ0oyWkMzZ25CRnd0Q1BOVG5mWmhQQTJTTC1BNUJYVGhEdWUwQ2VyUW00VVdzQXJMWkh1TmZfVFVQdVdyZ2pfdA?oc=5",
+      "publishedAt": "2026-12-18T14:53:45.000Z"
+    },
+    {
+      "title": "Preços de módulos solares chineses permanecem estáveis apesar da queda nos preços de células e wafers",
+      "summary": "Em sua atualização semanal para a pv magazine, a OPIS, empresa da Dow Jones, apresenta um panorama das principais tendências de preços da…",
+      "category": "precos",
+      "region": "INT",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/17/energia-solar-e-baterias-viabilizam-fabrica-de-acai-em-comunidade-ribeirinha-no-amazonas/",
-      "publishedAt": "2026-12-17T14:09:09.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/18/precos-de-modulos-solares-chineses-permanecem-estaveis-apesar-da-queda-nos-precos-de-celulas-e-wafers/",
+      "publishedAt": "2026-12-18T12:08:50.000Z"
+    },
+    {
+      "title": "Onyx conclui instalação de 16,64 kW em vidros fotovoltaicos em edifício histórico na Espanha",
+      "summary": "A fabricante espanhola especializada em fotovoltaica integrada a edificações (BIPV) forneceu 491 m² de vidro fotovoltaico semitransparente para a…",
+      "category": "mercado",
+      "region": "INT",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/18/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain/",
+      "publishedAt": "2026-12-18T10:05:14.000Z"
+    },
+    {
+      "title": "O mercado de baterias em usinas solares sujeitas a cortes de geração no Japão",
+      "summary": "A Kyushu Electric Power anunciou que ajudará proprietários de usinas solares beneficiadas por tarifas feed-in (FIT) a migrar para o regime de…",
+      "category": "armazenamento",
+      "region": "INT",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/18/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar/",
+      "publishedAt": "2026-12-18T10:00:27.000Z"
+    },
+    {
+      "title": "Prever o tempo é também prever a geração de energia solar",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Portal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmwyYnVmcGpNN3E1ZmZYUTRYNUVmWXBOYks4YVA0WDJobGoxYnhOT3lGMF81SkdGT09OWUYydTF1WV9oalNDZVRDbmhCNFZSenFVSk0xS1g3TFVMOVlRNFRVSjdFYXBDeFM4R3RUa2NxNmx0TjNCYWpmbUJCOGlCQi1ZMzE5aGltRFVuSWRUb09lNW82YUxtT0J5MkxaNDV1RUNfMjJYY2ZmYmRUekduNjBTOUd5Y3RGTGhvSVEtWEQ3ZU80c1ZCckl3?oc=5",
+      "publishedAt": "2026-12-18T09:05:07.000Z"
     },
     {
       "title": "Além do datasheet: como identificar perdas ocultas antes de escolher um módulo fotovoltaico?",
@@ -30,31 +66,22 @@
       "publishedAt": "2026-12-17T13:38:16.000Z"
     },
     {
-      "title": "CEITEC instala equipamentos para fabricar semicondutores destinados a inversores solares e veículos elétricos",
-      "summary": "Estatal prepara produção de transistores Mosfet de 1.200 V e diodos de potência em carbeto de silício (SiC).",
-      "category": "armazenamento",
+      "title": "Aneel libera 102,6 MW solares em Pernambuco",
+      "summary": "",
+      "category": "regulacao",
       "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/17/ceitec-instala-equipamentos-para-fabricar-semicondutores-destinados-a-inversores-solares-e-veiculos-eletricos/",
-      "publishedAt": "2026-12-17T12:35:27.000Z"
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnhPT2NWUTdoclRtM191WXlJSU9WM1A4LTFPbXV2d09oY0lPN01Tb0Fnd2VhVWUtOWtzVDA5WFlvMUpQaGJzYnFlN0RoTjJQbXlLaXp2VVRJYnRsR1pQTktCSnFOaFQ2a0ROQWoxY0hzdU5qYzNabXVzbjV1ZmhfVEhBVERyYjZTZFZ6ZUs2N1RQc2JSbjFZ?oc=5",
+      "publishedAt": "2026-12-18T16:02:23.000Z"
     },
     {
-      "title": "Quanto economizar com energia solar e baterias? Novo simulador promete responder isso em um minuto",
-      "summary": "",
-      "category": "armazenamento",
+      "title": "Geradoras conseguem liminares para não pagar multas do apagão de 2023",
+      "summary": "Falta de energia | Foto: Pixabay Nos últimos dias, diversas geradoras de energia renovável conseguiram decisões liminares para suspender a…",
+      "category": "regulacao",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVHdSU2tMR1E0cVVEcDJTQXN0cS0xU3U5c0F2UlFWWVp1TXk3bWg3Y0g1Wnk4eXBOQURCUHJSY2ZZT3U1dDhFeFRWSHd2SkstWTVIMXNiQmI2X19OajlhN1hfd0l5ZUlVZVJ0S0wtMjE4ZzBWUVlzY216M1IxaHdUR0lyQTBRdw?oc=5",
-      "publishedAt": "2026-12-16T15:37:20.000Z"
-    },
-    {
-      "title": "TCL Solar supera 1 GW em vendas de módulos fotovoltaicos no Brasil",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZSkVRV1lfNEpUeEIzeHBkaElxcG85SGYwU05WX0QtNW0yRWdMdUd1LUJDNkt5d0toZEVxRnlvdmMtdHhUQ2pRdE00Rlh4bGM5MmU2Y0lDUmc5UEh3ZnlpZWFmc2pkS3JoVFNjZEhUVTQtYURSYUc0?oc=5",
-      "publishedAt": "2026-12-16T13:40:59.000Z"
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/geracao/geradoras-conseguem-liminares-para-nao-pagar-multas-do-apagao-de-2023/",
+      "publishedAt": "2026-12-18T11:00:00.000Z"
     },
     {
       "title": "MME abre consulta pública sobre registro de emissões do sistema elétrico",
@@ -64,24 +91,6 @@
       "source": "MegaWhat",
       "url": "https://megawhat.uol.com.br/politica-energetica/mme-abre-consulta-publica-sobre-registro-de-emissoes-do-sistema-eletrico/",
       "publishedAt": "2026-12-17T20:20:02.000Z"
-    },
-    {
-      "title": "Curtailment, baterias e novos investimentos: o que esperar do mercado elétrico brasileiro nos próximos anos",
-      "summary": "*Conteúdo oferecido pela Aurora Energy Research Por:* Rodrigo Borges, Matheus Dias e Julia Alves Stehmman O setor elétrico brasileiro encerra 2026…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/conteudo-de-marca/coluna-aurora/curtailment-baterias-e-novos-investimentos-o-que-esperar-do-mercado-eletrico-brasileiro-nos-proximos-anos/",
-      "publishedAt": "2026-12-17T18:58:34.000Z"
-    },
-    {
-      "title": "Verão do El Niño deve favorecer hídricas no Sul e Sudeste, e eólica no Nordeste",
-      "summary": "Energia Renovável / Crédito: Kenueone (Pixabay) O verão com o El Niño deve ser de chuvas acima da média no Sul e Sudeste nos meses de janeiro e…",
-      "category": "mercado",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/geracao/verao-do-el-nino-deve-favorecer-hidricas-no-sul-e-sudeste-e-eolica-no-nordeste/",
-      "publishedAt": "2026-12-17T16:35:26.000Z"
     }
   ],
   "tariffFlag": {
