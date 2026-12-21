@@ -1,87 +1,96 @@
 {
-  "updatedAt": "2026-12-19T01:03:33.982Z",
+  "updatedAt": "2026-12-21T19:42:35.457Z",
   "ai": false,
   "items": [
     {
-      "title": "Aldo Solar conquista selo Pró-Ética após quatro anos de construção de seu programa de integridade",
+      "title": "Energia solar em locais isolados exige baterias para manter abastecimento",
       "summary": "",
-      "category": "mercado",
+      "category": "armazenamento",
       "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0LVNETWdqemVlV200Y2dpTWdmSHN2Q1hnSGxQal81QzY2aUtHWHJ3X2NkeThPYjQ0eXh0MktvWkRFNVhUcGc0RTFRTnItMEl6X0h3bWtKU0JqcW1VN2phYXVsRkhHNlNkbnZoZXNHaw?oc=5",
-      "publishedAt": "2026-12-18T18:57:57.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHJsT3ZjSWV5SWxQTkZ2M0tsQWNnT0UtR056ZG9ITTFuRjgtYW0waW9uYjRLQjZkWXFZa0lDWnJMZGpPcE9HcmRUaXFmREU5RDVsTnk1cU9pbUtUNzRsMF81SXVXa2R1aVlQMmhfV0FPUDA2MWlUaFYwQi1JTFlVNl93?oc=5",
+      "publishedAt": "2026-12-21T17:53:04.000Z"
     },
     {
-      "title": "ONS define regras para corte automático de minigeração distribuída em casos críticos",
-      "summary": "",
+      "title": "Projeções para curtailment de solares no Nordeste em 2029 variam de 14% a 29%",
+      "summary": "As novas regras sobre curtailment, a REN 1170, tem um efeito positivo ao distribuir as perdas de forma mais equitativa.",
       "category": "regulacao",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHJ4dU0wZ0tXblB4dmVTVmxQdnBDZjlUUWRadVQ3UzNwcDdIblZDNmpMSWlFZmk4YmFKZ1VLNEZYSHNnOTVMTWhzV2twT2hCQU9YdzZjUVdkWHdsd0N6VEc5SmVXR29vbDRZVENrT0lURVlVakhkX2VZSHpfSFVLSW9fUWo?oc=5",
-      "publishedAt": "2026-12-18T17:56:10.000Z"
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/21/projecoes-para-curtailment-de-solares-no-nordeste-em-2029-variam-de-14-a-29/",
+      "publishedAt": "2026-12-21T17:29:37.000Z"
     },
     {
-      "title": "Felicity Solar destaca inteligência artificial e armazenamento de energia em encontro com integradores",
-      "summary": "",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHItMlZTRHkwTmJUZTJ1TmNOWEttQUgwbHQzU0h6X2RqbUFzVTlZcjhOejk0RElqSUxhaVVHR2tzZW1yVWgzVkVNcXVHLTdNejhqaFNSQThrNjlXR0FaZEdnMVBzQk9ZdS1nRWRTdFVNdFlYZFdxRzB2bXJIYUF2TW9yVkxJdWxud25nZFJSQ09kc2ZDejB5QVM4VQ?oc=5",
-      "publishedAt": "2026-12-18T17:43:27.000Z"
-    },
-    {
-      "title": "Ônibus elétrico da UFSC completa 10 anos com mais de 180 mil km rodados movidos a energia solar",
-      "summary": "Primeiro ônibus 100% elétrico do país abastecido exclusivamente por energia solar já realizou cerca de 50 mil embarques, e suas baterias originais…",
-      "category": "armazenamento",
+      "title": "Kroma inicia operação comercial de complexo solar de 130 MWp em Pernambuco",
+      "summary": "Com investimento de R$ 420 milhões, o Complexo Solar Colinas nos municípios de Brejão e Garanhuns recebeu autorização da Aneel para operar as três…",
+      "category": "regulacao",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/18/onibus-eletrico-da-ufsc-completa-10-anos-com-mais-de-180-mil-km-rodados-movidos-a-energia-solar/",
-      "publishedAt": "2026-12-18T17:08:22.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/21/kroma-inicia-operacao-comercial-de-complexo-solar-de-130-mwp-em-pernambuco/",
+      "publishedAt": "2026-12-21T13:25:27.000Z"
     },
     {
-      "title": "Preços de módulos solares chineses permanecem estáveis apesar da queda nos preços de células e wafers",
-      "summary": "Em sua atualização semanal para a pv magazine, a OPIS, empresa da Dow Jones, apresenta um panorama das principais tendências de preços da…",
+      "title": "Preços da prata devem se estabilizar no início de 2027 com redução da demanda do setor solar",
+      "summary": "Os preços da prata devem passar por um período de estabilização no primeiro semestre de 2027, com uma possível recuperação no decorrer do ano, à…",
       "category": "precos",
-      "region": "INT",
+      "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/18/precos-de-modulos-solares-chineses-permanecem-estaveis-apesar-da-queda-nos-precos-de-celulas-e-wafers/",
-      "publishedAt": "2026-12-18T12:08:50.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/21/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens/",
+      "publishedAt": "2026-12-21T10:10:00.000Z"
     },
     {
-      "title": "Onyx conclui instalação de 16,64 kW em vidros fotovoltaicos em edifício histórico na Espanha",
-      "summary": "A fabricante espanhola especializada em fotovoltaica integrada a edificações (BIPV) forneceu 491 m² de vidro fotovoltaico semitransparente para a…",
-      "category": "mercado",
-      "region": "INT",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/18/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain/",
-      "publishedAt": "2026-12-18T10:05:14.000Z"
-    },
-    {
-      "title": "Prever o tempo é também prever a geração de energia solar",
+      "title": "Geração distribuída: o valor que a conta não consegue mostrar",
       "summary": "",
       "category": "mercado",
       "region": "BR",
-      "source": "Portal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmwyYnVmcGpNN3E1ZmZYUTRYNUVmWXBOYks4YVA0WDJobGoxYnhOT3lGMF81SkdGT09OWUYydTF1WV9oalNDZVRDbmhCNFZSenFVSk0xS1g3TFVMOVlRNFRVSjdFYXBDeFM4R3RUa2NxNmx0TjNCYWpmbUJCOGlCQi1ZMzE5aGltRFVuSWRUb09lNW82YUxtT0J5MkxaNDV1RUNfMjJYY2ZmYmRUekduNjBTOUd5Y3RGTGhvSVEtWEQ3ZU80c1ZCckl3?oc=5",
-      "publishedAt": "2026-12-18T09:05:07.000Z"
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTzdWN3V1Q3pDVmxtM1MwSldfeHJhOFA5dloxLWNQeXVDWVpKNngwQ0hEMlA2WVBSYlg4bmdwandWMjk2Mk5KMXFJdk9fXzJfZkRsQnB5bFFZS2RmZVdlRkRyY2xnMW1oUjgxVkVYUTJUWVlXa0Ew?oc=5",
+      "publishedAt": "2026-12-20T17:00:06.000Z"
     },
     {
-      "title": "Kroma inicia operação comercial de complexo solar em Pernambuco",
-      "summary": "Complexo Solar Colinas/Kroma Energia A Kroma Energia recebeu aval da Agência Nacional de Energia Elétrica (Aneel) para iniciar a operação…",
+      "title": "Novo CD e entrega em até 4 dias: os planos da Aldo Solar para 2027",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xdlJSUUdWaDc3d091anBUR05JWTN0YUQwT0ZhOGkxZDZjOHF6LTJPY1ZFWEV2Ukp0dzhpc2FXSVNWU1piNFAxU0psaERPMUphbXh1R0w1LWNQQnhoU0dKOVc4NXZCdVFWQV9OUQ?oc=5",
+      "publishedAt": "2026-12-20T17:00:01.000Z"
+    },
+    {
+      "title": "Consumo de energia bate recordes e solar atende 45% da demanda no pico",
+      "summary": "A demanda de energia elétrica no Brasil vem registrando sucessivos recordes em dezembro, impulsionada pelas altas temperaturas observadas em…",
+      "category": "mercado",
+      "region": "BR",
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/mercado-energetico/consumo/consumo-de-energia-bate-recordes-e-solar-atende-45-da-demanda-no-pico-nacional/",
+      "publishedAt": "2026-12-21T19:14:43.000Z"
+    },
+    {
+      "title": "Cortes de geração solar podem chegar a 29% no Nordeste, estima Aurora",
+      "summary": "Os cortes de geração de energia solar no Nordeste podem variar entre 14% e 29% em 2029, enquanto as restrições à produção eólica devem ficar entre…",
       "category": "regulacao",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/destaques-do-diario/kroma-inicia-operacao-comercial-de-complexo-solar-em-pernambuco/",
-      "publishedAt": "2026-12-18T18:21:48.000Z"
+      "url": "https://megawhat.uol.com.br/geracao/cortes-de-geracao-solar-podem-chegar-a-29-no-nordeste-estima-aurora/",
+      "publishedAt": "2026-12-21T14:06:07.000Z"
     },
     {
-      "title": "Aneel libera 102,6 MW solares em Pernambuco",
+      "title": "Maior oferta de térmicas muda curvas de armazenamento das hidrelétricas",
+      "summary": "Hidrelétrica Porto Primavera A construção das Curvas Referenciais de Armazenamento (CRef) para 2027 considerou uma disponibilidade de geração…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/noticias/maior-oferta-de-termicas-muda-curvas-de-armazenamento-das-hidreletricas/",
+      "publishedAt": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "title": "Transição energética: o desafio agora é fazer a política funcionar",
       "summary": "",
-      "category": "regulacao",
+      "category": "mercado",
       "region": "BR",
       "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnhPT2NWUTdoclRtM191WXlJSU9WM1A4LTFPbXV2d09oY0lPN01Tb0Fnd2VhVWUtOWtzVDA5WFlvMUpQaGJzYnFlN0RoTjJQbXlLaXp2VVRJYnRsR1pQTktCSnFOaFQ2a0ROQWoxY0hzdU5qYzNabXVzbjV1ZmhfVEhBVERyYjZTZFZ6ZUs2N1RQc2JSbjFZ?oc=5",
-      "publishedAt": "2026-12-18T16:02:23.000Z"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDhFYzF0QmNsRHg4cGZ6NXF2eVFObGthQWx1c3dQMnB5WXNSdl9wMHViM2RDbjlNYzVMSlYwcVNTejdiUXNfaXMxaDNWRGFHYjJmOHlRb3pQVTlfMmlpZjdUWS1laGR6X3BJX0p3MXk5ZTk0Q3RoSVdiWU5MQnhRMXhMSk1FX0JzdEctTHFPcFMydnVOc28zVU5jMGw5SzIyaERoTlJESi1NQ0Uxd1VraU1XRlg?oc=5",
+      "publishedAt": "2026-12-21T13:03:15.000Z"
     }
   ],
   "tariffFlag": {
