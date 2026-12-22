@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-22T17:26:55.542Z",
+  "updatedAt": "2026-12-22T22:49:57.383Z",
   "ai": false,
   "items": [
+    {
+      "title": "Brasil atinge 80 GW de capacidade instalada de geração solar",
+      "summary": "De acordo com projeções da Absolar, a instalação de novos projetos fotovoltaicos deve cair cerca de 34% em 2027, com a adição de 6,9 GW de…",
+      "category": "mercado",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/22/brasil-atinge-80-gw-de-capacidade-instalada-de-geracao-solar/",
+      "publishedAt": "2026-12-22T17:41:17.000Z"
+    },
+    {
+      "title": "MME abre consulta sobre exportação de excedentes de energia solar e eólica",
+      "summary": "",
+      "category": "regulacao",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUFDQkl5QXhtYnBXcS1jSWxqX1ltRW5hT2JWa3VaaERvcjNOdGtpaE9GSXpMcDRQSzdKVm9VOG13MVFiRjktT2tjamxCQlNrNW56MlZPTUNTY1E4LTBvWDZmUWNsN2h2NzVRX1FSLV9DQ0JGYmVJcW9Zb25rRkRITVNPWGVpQXVJb1E?oc=5",
+      "publishedAt": "2026-12-22T17:32:18.000Z"
+    },
     {
       "title": "RN prorroga até o fim de 2027 benefício fiscal para energia solar",
       "summary": "",
@@ -30,15 +48,6 @@
       "publishedAt": "2026-12-22T14:05:08.000Z"
     },
     {
-      "title": "O caixa do setor solar não pode depender do calendário bancário",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrN0k2Y0ZpczJpbmo4MEhTMUFYOWh5V3ZMWG9YclZFUjVZb0tCVk9UXzZMX3plQnIxai1zekVPYi1TM2tfRTRRbTJ2VDFWNk5OWXB4a0ZEeG5uRWoydDJibFRfSUxmSUtZanQ3aEE5dFNsUQ?oc=5",
-      "publishedAt": "2026-12-22T13:45:39.000Z"
-    },
-    {
       "title": "Excedentes de energia solar e eólica podem transformar o consumo industrial nos EUA",
       "summary": "Pesquisadores do MIT identificaram que a eletricidade excedente gerada por sistemas com elevada participação de fontes renováveis pode estar…",
       "category": "tecnologia",
@@ -48,13 +57,13 @@
       "publishedAt": "2026-12-22T10:20:00.000Z"
     },
     {
-      "title": "Neoenergia implantará 250 MW de baterias junto a ativos eólicos e solares",
-      "summary": "Os sete projetos conquistados nos primeiros leilões de baterias do Brasil somam 210 MW de disponibilidade de potência e investimentos estimados em…",
-      "category": "armazenamento",
+      "title": "MME discute regras para exportação de energia, inclusive eólica e solar",
+      "summary": "",
+      "category": "regulacao",
       "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/21/neoenergia-implantara-250-mw-de-baterias-junto-a-ativos-eolicos-e-solares/",
-      "publishedAt": "2026-12-21T19:51:28.000Z"
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUy1HckNHanYyNDc2bmd2SHBLaE80SWVPTzFVeEhXRFc5YXNrQVhOeHJibXZXaGlKV1BYaGt2UXp3N1c3RDhPM0l6VDVkMWQ2cExZdE9ZYVkxX0tXSHFCNm1rUEg2OUYxQ3ZQRUVjbWI0VGRVRldyU0otZGJLRWNtMHlYYUtVdGl1Nk9HQlVyUERlYkFMVmtUNC1zS2VBc2RGbXNqYnlRMlhjNWRySDhJa1FPSjBWRUxJdldxUw?oc=5",
+      "publishedAt": "2026-12-22T21:02:24.000Z"
     },
     {
       "title": "Governo quer exportar energia solar e eólica para reduzir cortes de geração",
@@ -66,13 +75,13 @@
       "publishedAt": "2026-12-22T13:33:44.000Z"
     },
     {
-      "title": "Transição energética: o desafio agora é fazer a política funcionar",
-      "summary": "",
-      "category": "mercado",
+      "title": "ISA Energia recebe aval para iniciar obras do Projeto Itatiaia, orçado em R$ 2,7 bi",
+      "summary": "Subestação/ DIvulgação: ISA Energia A ISA Energia recebeu, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) a…",
+      "category": "regulacao",
       "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDhFYzF0QmNsRHg4cGZ6NXF2eVFObGthQWx1c3dQMnB5WXNSdl9wMHViM2RDbjlNYzVMSlYwcVNTejdiUXNfaXMxaDNWRGFHYjJmOHlRb3pQVTlfMmlpZjdUWS1laGR6X3BJX0p3MXk5ZTk0Q3RoSVdiWU5MQnhRMXhMSk1FX0JzdEctTHFPcFMydnVOc28zVU5jMGw5SzIyaERoTlJESi1NQ0Uxd1VraU1XRlg?oc=5",
-      "publishedAt": "2026-12-21T13:03:15.000Z"
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/transmissao/isa-energia-recebe-aval-para-iniciar-obras-do-projeto-itatiaia-orcado-em-r-27-bi/",
+      "publishedAt": "2026-12-22T20:26:31.000Z"
     }
   ],
   "tariffFlag": {
