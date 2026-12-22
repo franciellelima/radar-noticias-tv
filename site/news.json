@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-21T19:42:35.457Z",
+  "updatedAt": "2026-12-22T01:59:22.497Z",
   "ai": false,
   "items": [
+    {
+      "title": "Neoenergia implantará 250 MW de baterias junto a ativos eólicos e solares",
+      "summary": "Os sete projetos conquistados nos primeiros leilões de baterias do Brasil somam 210 MW de disponibilidade de potência e investimentos estimados em…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/21/neoenergia-implantara-250-mw-de-baterias-junto-a-ativos-eolicos-e-solares/",
+      "publishedAt": "2026-12-21T19:51:28.000Z"
+    },
     {
       "title": "Energia solar em locais isolados exige baterias para manter abastecimento",
       "summary": "",
@@ -28,15 +37,6 @@
       "source": "PV Magazine Brasil",
       "url": "https://www.pv-magazine-brasil.com/2026/12/21/kroma-inicia-operacao-comercial-de-complexo-solar-de-130-mwp-em-pernambuco/",
       "publishedAt": "2026-12-21T13:25:27.000Z"
-    },
-    {
-      "title": "Preços da prata devem se estabilizar no início de 2027 com redução da demanda do setor solar",
-      "summary": "Os preços da prata devem passar por um período de estabilização no primeiro semestre de 2027, com uma possível recuperação no decorrer do ano, à…",
-      "category": "precos",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/21/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens/",
-      "publishedAt": "2026-12-21T10:10:00.000Z"
     },
     {
       "title": "Geração distribuída: o valor que a conta não consegue mostrar",
