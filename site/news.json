@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-22T22:49:57.383Z",
+  "updatedAt": "2026-12-23T17:05:07.227Z",
   "ai": false,
   "items": [
+    {
+      "title": "Sabina, centro de ciência e educação de Santo André (SP), terá usina solar de 529 MWh por ano",
+      "summary": "Projeto de R$ 3,98 milhões prevê instalação de sistema fotovoltaico na cobertura, modernização da iluminação e substituição de equipamentos de…",
+      "category": "mercado",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/23/sabina-centro-de-ciencia-e-educacao-de-santo-andre-sp-tera-usina-solar-de-529-mwh-por-ano/",
+      "publishedAt": "2026-12-23T12:32:00.000Z"
+    },
+    {
+      "title": "Ataque cibernético à Ofgem gera incertezas sobre pagamentos pela geração solar residencial no Reino Unido",
+      "summary": "Após o mais recente ataque cibernético ao setor elétrico britânico, a Ofgem retirou do ar o cadastro de instalações beneficiárias do regime de…",
+      "category": "regulacao",
+      "region": "INT",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/23/ofgem-cyberattack-creates-solar-payment-uncertainty-for-uk-households/",
+      "publishedAt": "2026-12-23T10:25:00.000Z"
+    },
     {
       "title": "Brasil atinge 80 GW de capacidade instalada de geração solar",
       "summary": "De acordo com projeções da Absolar, a instalação de novos projetos fotovoltaicos deve cair cerca de 34% em 2027, com a adição de 6,9 GW de…",
@@ -39,22 +57,13 @@
       "publishedAt": "2026-12-22T14:25:29.000Z"
     },
     {
-      "title": "Nebulosidade fora de época desafia a geração solar em 2026",
-      "summary": "O balanço de 2026 evidencia diferenças importantes na disponibilidade de recurso solar entre as regiões brasileiras.",
+      "title": "Solar chega a 80 GW, mas prevê retração de 34% em 2027",
+      "summary": "",
       "category": "mercado",
       "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/22/nebulosidade-fora-de-epoca-desafia-a-geracao-solar-em-2026/",
-      "publishedAt": "2026-12-22T14:05:08.000Z"
-    },
-    {
-      "title": "Excedentes de energia solar e eólica podem transformar o consumo industrial nos EUA",
-      "summary": "Pesquisadores do MIT identificaram que a eletricidade excedente gerada por sistemas com elevada participação de fontes renováveis pode estar…",
-      "category": "tecnologia",
-      "region": "INT",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/22/surplus-solar-wind-power-could-reshape-us-industrial-energy-use/",
-      "publishedAt": "2026-12-22T10:20:00.000Z"
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONU1fNE0wRnNiUE9sWWxmZVdZTXI3TnhXRnR6dXNrOFJ4WDZ0YVBVTUtqdlozd3J5cG85LXpGRWoxSU9qRDFGN3g4UFBHaVozSW1HNnFjYXFNVzExV2MxcUZhU2FwdW80T0xLUVlHVk5EWEZ1enRPajRVNFdpZ1gwVzFJMWZzc0p3ZnFPUlQ4VnUtWU0yM2prN1VkZ21lNngxbDlfYU5mRDdTX29w?oc=5",
+      "publishedAt": "2026-12-23T12:03:05.000Z"
     },
     {
       "title": "MME discute regras para exportação de energia, inclusive eólica e solar",
@@ -66,22 +75,22 @@
       "publishedAt": "2026-12-22T21:02:24.000Z"
     },
     {
-      "title": "Governo quer exportar energia solar e eólica para reduzir cortes de geração",
-      "summary": "Gerdau terá autoprodução com a Newave no parque solar Arinos.",
-      "category": "regulacao",
+      "title": "Petrobras contrata nova plataforma e assume 100% de ativos na Bacia de Campos",
+      "summary": "FPSO Anita Garibaldi, da Petrobras, que faz parte da revitalização de Marlim, na bacia de Campos A Petrobras firmou contrato com a Yinson para a…",
+      "category": "armazenamento",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/politica-energetica/governo-quer-exportar-energia-solar-e-eolica-para-reduzir-cortes-de-geracao/",
-      "publishedAt": "2026-12-22T13:33:44.000Z"
+      "url": "https://megawhat.uol.com.br/economia-e-politica/petrobras-contrata-nova-plataforma-e-assume-100-de-ativos-na-bacia-de-campos/",
+      "publishedAt": "2026-12-23T15:35:58.000Z"
     },
     {
-      "title": "ISA Energia recebe aval para iniciar obras do Projeto Itatiaia, orçado em R$ 2,7 bi",
-      "summary": "Subestação/ DIvulgação: ISA Energia A ISA Energia recebeu, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) a…",
-      "category": "regulacao",
+      "title": "William Nozaki é eleito diretor de Transição Energética da Petrobras",
+      "summary": "William Nozaki, diretor de Transição Energética e Sustentabilidade da Petrobras O Conselho de Administração da Petrobras elegeu William Nozaki…",
+      "category": "mercado",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/transmissao/isa-energia-recebe-aval-para-iniciar-obras-do-projeto-itatiaia-orcado-em-r-27-bi/",
-      "publishedAt": "2026-12-22T20:26:31.000Z"
+      "url": "https://megawhat.uol.com.br/oleo-e-gas/william-nozaki-e-eleito-diretor-de-transicao-energetica-da-petrobras/",
+      "publishedAt": "2026-12-23T15:33:07.000Z"
     }
   ],
   "tariffFlag": {
