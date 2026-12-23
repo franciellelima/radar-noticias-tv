@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:05:07.227Z",
+  "updatedAt": "2026-12-23T22:40:30.160Z",
   "ai": false,
   "items": [
     {
@@ -75,22 +75,22 @@
       "publishedAt": "2026-12-22T21:02:24.000Z"
     },
     {
-      "title": "Petrobras contrata nova plataforma e assume 100% de ativos na Bacia de Campos",
-      "summary": "FPSO Anita Garibaldi, da Petrobras, que faz parte da revitalização de Marlim, na bacia de Campos A Petrobras firmou contrato com a Yinson para a…",
+      "title": "Baterias terão efeito limitado nos cortes de geração de energia, diz Fitch",
+      "summary": "Projeto de baterias da EDP no Chile A contratação de cerca de 3 GW em baterias no leilão de reserva de capacidade na forma de potência (LRCap) de…",
       "category": "armazenamento",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/economia-e-politica/petrobras-contrata-nova-plataforma-e-assume-100-de-ativos-na-bacia-de-campos/",
-      "publishedAt": "2026-12-23T15:35:58.000Z"
+      "url": "https://megawhat.uol.com.br/armazenamento/baterias-terao-efeito-limitado-nos-cortes-de-geracao-de-energia-diz-fitch/",
+      "publishedAt": "2026-12-23T19:40:11.000Z"
     },
     {
-      "title": "William Nozaki é eleito diretor de Transição Energética da Petrobras",
-      "summary": "William Nozaki, diretor de Transição Energética e Sustentabilidade da Petrobras O Conselho de Administração da Petrobras elegeu William Nozaki…",
+      "title": "Ultragaz é autorizada a importar energia do Paraguai",
+      "summary": "Escritório Ultragaz/Crédito: Maurício Moreno A Ultragaz Comercializadora de Energia recebeu aval para importar energia elétrica do Paraguai para…",
       "category": "mercado",
-      "region": "BR",
+      "region": "INT",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/oleo-e-gas/william-nozaki-e-eleito-diretor-de-transicao-energetica-da-petrobras/",
-      "publishedAt": "2026-12-23T15:33:07.000Z"
+      "url": "https://megawhat.uol.com.br/destaques-do-diario/ultragaz-e-autorizada-a-importar-energia-do-paraguai/",
+      "publishedAt": "2026-12-23T19:01:38.000Z"
     }
   ],
   "tariffFlag": {
