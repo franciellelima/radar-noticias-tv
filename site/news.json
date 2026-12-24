@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-23T22:40:30.160Z",
+  "updatedAt": "2026-12-24T17:05:41.303Z",
   "ai": false,
   "items": [
+    {
+      "title": "Projeto de lei no Senado propõe baterias solares mais acessíveis, menos diesel e reciclagem de equipamentos",
+      "summary": "",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mZUlqWDM3SEViajN2QUt5VEkzbWpVY1NGTWtMRndxZWFlaFdiekxWVWJNcjUwN1BlUWw3Rkd5Rkd3SFBhQnVScnJXbjRZVGtWVkJJWmZIbjhSV3FTMG1PYVNjUmlZLUI5dkQ3d01PeWFKeFFtdUVIWjNqWQ?oc=5",
+      "publishedAt": "2026-12-24T12:24:17.000Z"
+    },
+    {
+      "title": "Mercado solar brasileiro entra em nova fase com avanço das baterias e desaceleração da GD",
+      "summary": "Balanço da Greener aponta 3 GW de potência contratada nos primeiros leilões de armazenamento, 7,3 GW de novas conexões de geração distribuída e…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/24/mercado-solar-brasileiro-entra-em-nova-fase-com-avanco-das-baterias-e-desaceleracao-da-gd/",
+      "publishedAt": "2026-12-24T12:08:28.000Z"
+    },
     {
       "title": "Sabina, centro de ciência e educação de Santo André (SP), terá usina solar de 529 MWh por ano",
       "summary": "Projeto de R$ 3,98 milhões prevê instalação de sistema fotovoltaico na cobertura, modernização da iluminação e substituição de equipamentos de…",
@@ -21,16 +39,7 @@
       "publishedAt": "2026-12-23T10:25:00.000Z"
     },
     {
-      "title": "Brasil atinge 80 GW de capacidade instalada de geração solar",
-      "summary": "De acordo com projeções da Absolar, a instalação de novos projetos fotovoltaicos deve cair cerca de 34% em 2027, com a adição de 6,9 GW de…",
-      "category": "mercado",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/22/brasil-atinge-80-gw-de-capacidade-instalada-de-geracao-solar/",
-      "publishedAt": "2026-12-22T17:41:17.000Z"
-    },
-    {
-      "title": "MME abre consulta sobre exportação de excedentes de energia solar e eólica",
+      "title": "MME abre consulta para viabilizar exportação de excedentes de energia solar e eólica",
       "summary": "",
       "category": "regulacao",
       "region": "BR",
@@ -46,15 +55,6 @@
       "source": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EVXJJU0Y4UDduTjAtNVg5NEF5enNfRTVTaS1rWm1sZTl1YnJVbHJrbHdRY2lEM2RnQ3AzYjNTeGNLYTFhRGdQU2toSkt2UngzWFlXcUN1X05VaEdiSUVpTXd5a0FhVTJMOTBpckNhT0F0R3M?oc=5",
       "publishedAt": "2026-12-22T15:15:42.000Z"
-    },
-    {
-      "title": "Brasil atinge 80 GW de capacidade instalada em projetos de energia solar",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMM3MyQTgxNXdDbjRGc1VwTUVteUpxb01GdUd5WFlJdUg3cjlhWmQ0NUtVOUQxbnlVa01LRmxidW9raERPX1drSHlMUzdZNk1YVm9DbWxSZmlCa2k1VENFVXZLMA?oc=5",
-      "publishedAt": "2026-12-22T14:25:29.000Z"
     },
     {
       "title": "Solar chega a 80 GW, mas prevê retração de 34% em 2027",
