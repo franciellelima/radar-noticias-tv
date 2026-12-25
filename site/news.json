@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:07:37.702Z",
+  "updatedAt": "2026-12-25T22:35:23.410Z",
   "ai": false,
   "items": [
     {
@@ -57,13 +57,13 @@
       "publishedAt": "2026-12-23T12:03:05.000Z"
     },
     {
-      "title": "MME discute regras para exportação de energia, inclusive eólica e solar",
+      "title": "MME prorroga CPs sobre emissões de CO2 e flexibilidade operativa do SIN",
       "summary": "",
       "category": "regulacao",
       "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUy1HckNHanYyNDc2bmd2SHBLaE80SWVPTzFVeEhXRFc5YXNrQVhOeHJibXZXaGlKV1BYaGt2UXp3N1c3RDhPM0l6VDVkMWQ2cExZdE9ZYVkxX0tXSHFCNm1rUEg2OUYxQ3ZQRUVjbWI0VGRVRldyU0otZGJLRWNtMHlYYUtVdGl1Nk9HQlVyUERlYkFMVmtUNC1zS2VBc2RGbXNqYnlRMlhjNWRySDhJa1FPSjBWRUxJdldxUw?oc=5",
-      "publishedAt": "2026-12-22T21:02:24.000Z"
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTG9nVTYtdGd1ZjRFLWFwOE5DVVNOM3gtbm9VOU5DaFRZNV8wT2FQbWk2Zm5oQmY1aEVsaGhYU1FZMjl4WG8yTkkzVloxeWVTUEpGdDYyRzRPNDByOFhIYXY3RlpFcl9LUkt0MS1KYWt3bVNxck9iM0ZhNA?oc=5",
+      "publishedAt": "2026-12-25T20:00:46.000Z"
     },
     {
       "title": "Baterias entram na parceria da ABSOLAR com a indústria chinesa",
@@ -75,15 +75,6 @@
       "publishedAt": "2026-12-25T17:00:30.000Z"
     },
     {
-      "title": "Entrevista: presidente da Abradee fala sobre excedentes de GD, apagões e futuro das redes",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHQng4cUJmRXo2ZGRlTjRGYm1nb19hV1FfS2xiamY4NDJ5S3V3OGcyUGxtTVFkVjN6cHdUMTQxNFdXRnJackpLWm15NmkwX2pMaHZBank2eU9OUWl3MzkybUMyUGlEZFJYNVJfOFZjMVZnLWM?oc=5",
-      "publishedAt": "2026-12-25T13:00:48.000Z"
-    },
-    {
       "title": "Baterias terão efeito limitado nos cortes de geração de energia, diz Fitch",
       "summary": "Projeto de baterias da EDP no Chile A contratação de cerca de 3 GW em baterias no leilão de reserva de capacidade na forma de potência (LRCap) de…",
       "category": "armazenamento",
@@ -91,6 +82,15 @@
       "source": "MegaWhat",
       "url": "https://megawhat.uol.com.br/armazenamento/baterias-terao-efeito-limitado-nos-cortes-de-geracao-de-energia-diz-fitch/",
       "publishedAt": "2026-12-23T19:40:11.000Z"
+    },
+    {
+      "title": "Ultragaz é autorizada a importar energia do Paraguai",
+      "summary": "Escritório Ultragaz/Crédito: Maurício Moreno A Ultragaz Comercializadora de Energia recebeu aval para importar energia elétrica do Paraguai para…",
+      "category": "mercado",
+      "region": "INT",
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/destaques-do-diario/ultragaz-e-autorizada-a-importar-energia-do-paraguai/",
+      "publishedAt": "2026-12-23T19:01:38.000Z"
     }
   ],
   "tariffFlag": {
