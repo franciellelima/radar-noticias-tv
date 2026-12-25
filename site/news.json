@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:35:26.790Z",
+  "updatedAt": "2026-12-25T17:07:37.702Z",
   "ai": false,
   "items": [
     {
@@ -39,22 +39,13 @@
       "publishedAt": "2026-12-23T10:25:00.000Z"
     },
     {
-      "title": "MME abre consulta para viabilizar exportação de excedentes de energia solar e eólica",
-      "summary": "",
-      "category": "regulacao",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUFDQkl5QXhtYnBXcS1jSWxqX1ltRW5hT2JWa3VaaERvcjNOdGtpaE9GSXpMcDRQSzdKVm9VOG13MVFiRjktT2tjamxCQlNrNW56MlZPTUNTY1E4LTBvWDZmUWNsN2h2NzVRX1FSLV9DQ0JGYmVJcW9Zb25rRkRITVNPWGVpQXVJb1E?oc=5",
-      "publishedAt": "2026-12-22T17:32:18.000Z"
-    },
-    {
-      "title": "RN prorroga até o fim de 2027 benefício fiscal para energia solar",
+      "title": "Ministério discute exportação de energia solar e eólica",
       "summary": "",
       "category": "mercado",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EVXJJU0Y4UDduTjAtNVg5NEF5enNfRTVTaS1rWm1sZTl1YnJVbHJrbHdRY2lEM2RnQ3AzYjNTeGNLYTFhRGdQU2toSkt2UngzWFlXcUN1X05VaEdiSUVpTXd5a0FhVTJMOTBpckNhT0F0R3M?oc=5",
-      "publishedAt": "2026-12-22T15:15:42.000Z"
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWZ2aVhCWE5pVlo3ZVl3SktHODc2ZERUckR0Y0FFUlpaZTFqc0VHUzItUUkxVGdXT2dMakFyVlNvTTB0U1J0Q1dROTdhVG5scGd2a1ZSamRPS2N0d185WHNYN3ZvbHV4WWVKTzJQWTIyWXhQaTR3VFh2WW1USUxLZmZJaXRFbHlJV0tRaEFLTEtoZm9pVmZjY1FWbXRuSmpMQTNtQVZMYXdZQQ?oc=5",
+      "publishedAt": "2026-12-23T12:59:42.000Z"
     },
     {
       "title": "Solar chega a 80 GW, mas prevê retração de 34% em 2027",
@@ -75,6 +66,24 @@
       "publishedAt": "2026-12-22T21:02:24.000Z"
     },
     {
+      "title": "Baterias entram na parceria da ABSOLAR com a indústria chinesa",
+      "summary": "",
+      "category": "armazenamento",
+      "region": "INT",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QNEFnMDJUSlhKSFJxYWdqeGhyaGs2dFlfQWJlcXlERV9MMm9JNjlaZkRYUlVpdjgzRVZZVU0tUlIxX2hsR1ZGWGg0ZEtIckpReklQNkRkam10V0FOTnVya25fVzJCcVpadVlKU3NHdXdJalVjcW1sZDh3?oc=5",
+      "publishedAt": "2026-12-25T17:00:30.000Z"
+    },
+    {
+      "title": "Entrevista: presidente da Abradee fala sobre excedentes de GD, apagões e futuro das redes",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHQng4cUJmRXo2ZGRlTjRGYm1nb19hV1FfS2xiamY4NDJ5S3V3OGcyUGxtTVFkVjN6cHdUMTQxNFdXRnJackpLWm15NmkwX2pMaHZBank2eU9OUWl3MzkybUMyUGlEZFJYNVJfOFZjMVZnLWM?oc=5",
+      "publishedAt": "2026-12-25T13:00:48.000Z"
+    },
+    {
       "title": "Baterias terão efeito limitado nos cortes de geração de energia, diz Fitch",
       "summary": "Projeto de baterias da EDP no Chile A contratação de cerca de 3 GW em baterias no leilão de reserva de capacidade na forma de potência (LRCap) de…",
       "category": "armazenamento",
@@ -82,15 +91,6 @@
       "source": "MegaWhat",
       "url": "https://megawhat.uol.com.br/armazenamento/baterias-terao-efeito-limitado-nos-cortes-de-geracao-de-energia-diz-fitch/",
       "publishedAt": "2026-12-23T19:40:11.000Z"
-    },
-    {
-      "title": "Ultragaz é autorizada a importar energia do Paraguai",
-      "summary": "Escritório Ultragaz/Crédito: Maurício Moreno A Ultragaz Comercializadora de Energia recebeu aval para importar energia elétrica do Paraguai para…",
-      "category": "mercado",
-      "region": "INT",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/destaques-do-diario/ultragaz-e-autorizada-a-importar-energia-do-paraguai/",
-      "publishedAt": "2026-12-23T19:01:38.000Z"
     }
   ],
   "tariffFlag": {
