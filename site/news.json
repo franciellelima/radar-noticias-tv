@@ -1,96 +1,69 @@
 {
-  "updatedAt": "2026-12-25T22:35:23.410Z",
+  "updatedAt": "2026-12-28T20:39:50.265Z",
   "ai": false,
   "items": [
     {
-      "title": "Projeto de lei no Senado propõe baterias solares mais acessíveis, menos diesel e reciclagem de equipamentos",
-      "summary": "",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mZUlqWDM3SEViajN2QUt5VEkzbWpVY1NGTWtMRndxZWFlaFdiekxWVWJNcjUwN1BlUWw3Rkd5Rkd3SFBhQnVScnJXbjRZVGtWVkJJWmZIbjhSV3FTMG1PYVNjUmlZLUI5dkQ3d01PeWFKeFFtdUVIWjNqWQ?oc=5",
-      "publishedAt": "2026-12-24T12:24:17.000Z"
-    },
-    {
-      "title": "Mercado solar brasileiro entra em nova fase com avanço das baterias e desaceleração da GD",
-      "summary": "Balanço da Greener aponta 3 GW de potência contratada nos primeiros leilões de armazenamento, 7,3 GW de novas conexões de geração distribuída e…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/24/mercado-solar-brasileiro-entra-em-nova-fase-com-avanco-das-baterias-e-desaceleracao-da-gd/",
-      "publishedAt": "2026-12-24T12:08:28.000Z"
-    },
-    {
-      "title": "Sabina, centro de ciência e educação de Santo André (SP), terá usina solar de 529 MWh por ano",
-      "summary": "Projeto de R$ 3,98 milhões prevê instalação de sistema fotovoltaico na cobertura, modernização da iluminação e substituição de equipamentos de…",
-      "category": "mercado",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/23/sabina-centro-de-ciencia-e-educacao-de-santo-andre-sp-tera-usina-solar-de-529-mwh-por-ano/",
-      "publishedAt": "2026-12-23T12:32:00.000Z"
-    },
-    {
-      "title": "Ataque cibernético à Ofgem gera incertezas sobre pagamentos pela geração solar residencial no Reino Unido",
-      "summary": "Após o mais recente ataque cibernético ao setor elétrico britânico, a Ofgem retirou do ar o cadastro de instalações beneficiárias do regime de…",
-      "category": "regulacao",
-      "region": "INT",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/23/ofgem-cyberattack-creates-solar-payment-uncertainty-for-uk-households/",
-      "publishedAt": "2026-12-23T10:25:00.000Z"
-    },
-    {
-      "title": "Ministério discute exportação de energia solar e eólica",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWZ2aVhCWE5pVlo3ZVl3SktHODc2ZERUckR0Y0FFUlpaZTFqc0VHUzItUUkxVGdXT2dMakFyVlNvTTB0U1J0Q1dROTdhVG5scGd2a1ZSamRPS2N0d185WHNYN3ZvbHV4WWVKTzJQWTIyWXhQaTR3VFh2WW1USUxLZmZJaXRFbHlJV0tRaEFLTEtoZm9pVmZjY1FWbXRuSmpMQTNtQVZMYXdZQQ?oc=5",
-      "publishedAt": "2026-12-23T12:59:42.000Z"
-    },
-    {
-      "title": "Solar chega a 80 GW, mas prevê retração de 34% em 2027",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONU1fNE0wRnNiUE9sWWxmZVdZTXI3TnhXRnR6dXNrOFJ4WDZ0YVBVTUtqdlozd3J5cG85LXpGRWoxSU9qRDFGN3g4UFBHaVozSW1HNnFjYXFNVzExV2MxcUZhU2FwdW80T0xLUVlHVk5EWEZ1enRPajRVNFdpZ1gwVzFJMWZzc0p3ZnFPUlQ4VnUtWU0yM2prN1VkZ21lNngxbDlfYU5mRDdTX29w?oc=5",
-      "publishedAt": "2026-12-23T12:03:05.000Z"
-    },
-    {
-      "title": "MME prorroga CPs sobre emissões de CO2 e flexibilidade operativa do SIN",
-      "summary": "",
+      "title": "Retrospectiva 2026: cerco regulatório à geração distribuída se fecha",
+      "summary": "Com 57 GW de potência instalada no Brasil, a geração solar distribuída passa por uma redução dos incentivos econômicos, maior rigor nas regras de…",
       "category": "regulacao",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTG9nVTYtdGd1ZjRFLWFwOE5DVVNOM3gtbm9VOU5DaFRZNV8wT2FQbWk2Zm5oQmY1aEVsaGhYU1FZMjl4WG8yTkkzVloxeWVTUEpGdDYyRzRPNDByOFhIYXY3RlpFcl9LUkt0MS1KYWt3bVNxck9iM0ZhNA?oc=5",
-      "publishedAt": "2026-12-25T20:00:46.000Z"
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/28/retrospectiva-2026-cerco-regulatorio-a-geracao-distribuida-se-fecha/",
+      "publishedAt": "2026-12-28T15:16:05.000Z"
     },
     {
-      "title": "Baterias entram na parceria da ABSOLAR com a indústria chinesa",
+      "title": "Curitiba fecha financiamento de € 100 milhões para ônibus elétricos e energia solar",
+      "summary": "Acordo com banco alemão KfW prevê aquisição de veículos para corredores de BRT, infraestrutura de recarga e instalação de sistemas fotovoltaicos…",
+      "category": "mercado",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/28/curitiba-fecha-financiamento-de-e-100-milhoes-para-onibus-eletricos-e-energia-solar/",
+      "publishedAt": "2026-12-28T14:29:29.000Z"
+    },
+    {
+      "title": "Governo abre consulta para exportar excedentes de energia solar e eólica",
+      "summary": "Tomada de subsídios busca definir diretrizes para comercialização de energia renovável interruptível com países vizinhos e avaliar a criação de um…",
+      "category": "regulacao",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/28/governo-abre-consulta-para-exportar-excedentes-de-energia-solar-e-eolica/",
+      "publishedAt": "2026-12-28T14:29:13.000Z"
+    },
+    {
+      "title": "Balanço 2026: setor solar avança em baterias, mas vê importação de módulos recuar mais de 40%",
       "summary": "",
       "category": "armazenamento",
-      "region": "INT",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QNEFnMDJUSlhKSFJxYWdqeGhyaGs2dFlfQWJlcXlERV9MMm9JNjlaZkRYUlVpdjgzRVZZVU0tUlIxX2hsR1ZGWGg0ZEtIckpReklQNkRkam10V0FOTnVya25fVzJCcVpadVlKU3NHdXdJalVjcW1sZDh3?oc=5",
-      "publishedAt": "2026-12-25T17:00:30.000Z"
-    },
-    {
-      "title": "Baterias terão efeito limitado nos cortes de geração de energia, diz Fitch",
-      "summary": "Projeto de baterias da EDP no Chile A contratação de cerca de 3 GW em baterias no leilão de reserva de capacidade na forma de potência (LRCap) de…",
-      "category": "armazenamento",
       "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/armazenamento/baterias-terao-efeito-limitado-nos-cortes-de-geracao-de-energia-diz-fitch/",
-      "publishedAt": "2026-12-23T19:40:11.000Z"
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ic0lMUUNEWlpzOUlPVzkwOG5WbXFiQUhEOHpUb2dMaEhyRDYtcUNtblFWU1V2X3ZCT1lZZGpMenNuTTZvMTVBTFRzcEVoejdOSmQ0S3FnbDMtS3diOWFNd2RSNi0yOWNnQmRjUWlTOA?oc=5",
+      "publishedAt": "2026-12-27T20:00:32.000Z"
     },
     {
-      "title": "Ultragaz é autorizada a importar energia do Paraguai",
-      "summary": "Escritório Ultragaz/Crédito: Maurício Moreno A Ultragaz Comercializadora de Energia recebeu aval para importar energia elétrica do Paraguai para…",
+      "title": "Capacidade solar dos Estados Unidos deve quase triplicar até 2035",
+      "summary": "",
       "category": "mercado",
       "region": "INT",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FUUNBa3FwZWhzSUhPSmg4Q1RmbmxsSDVkZE9TODhlRERwOTlfRFpDVThKREhKczA3UXZTZkx4QlNHdjRyWmNubTg1UWU5RE1TUEZMck1wUlYzVWJkZHp1VVU2SEllZmI5RWl3VzhhRDNianJfeXZreVcybDhNUQ?oc=5",
+      "publishedAt": "2026-12-27T16:00:59.000Z"
+    },
+    {
+      "title": "Mesmo gastando R$ 10 mil por mês com gerador a diesel, produtor perde 68 mil tilápias após apagão",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zMW5OV25fZnQzNl9SVnFkbHpvVVdGYk5YQVVNMGM2R1BvYmJudDhwWUVIOWhYUVV3MVB1VlJUNk8xU3ZhVEpLSm5tSlBVUC1VM1NEcmRlQnZHaEI1aFQ5YXNJUkFhdmVOWkRVampvekd2ZVRNQWVxQ1V4M25JV0E?oc=5",
+      "publishedAt": "2026-12-28T18:33:42.000Z"
+    },
+    {
+      "title": "Aneel revoga outorgas de 18 usinas por atrasos e dificuldades financeiras",
+      "summary": "Usinas solares e eólicas - Foto: divulgação 2W Ecobank A Agência Nacional de Energia Elétrica (Aneel) revogou as outorgas de 18 empreendimentos de…",
+      "category": "regulacao",
+      "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/destaques-do-diario/ultragaz-e-autorizada-a-importar-energia-do-paraguai/",
-      "publishedAt": "2026-12-23T19:01:38.000Z"
+      "url": "https://megawhat.uol.com.br/destaques-do-diario/aneel-revoga-outorgas-de-18-usinas-por-atrasos-e-dificuldades-financeiras/",
+      "publishedAt": "2026-12-28T14:01:39.000Z"
     }
   ],
   "tariffFlag": {
