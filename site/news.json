@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:46:11.442Z",
+  "updatedAt": "2026-12-29T23:14:30.906Z",
   "ai": false,
   "items": [
     {
@@ -21,22 +21,22 @@
       "publishedAt": "2026-12-29T12:59:30.000Z"
     },
     {
-      "title": "Retrospectiva 2026: cerco regulatório à geração distribuída se fecha",
-      "summary": "Com 57 GW de potência instalada no Brasil, a geração solar distribuída passa por uma redução dos incentivos econômicos, maior rigor nas regras de…",
+      "title": "Como a energia solar plug-in conquistou os norte-americanos em 2026",
+      "summary": "Em 2026, a energia solar plug-in ganhou popularidade nos Estados Unidos, com projetos de lei para autorizar o uso desses dispositivos apresentados…",
       "category": "regulacao",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/28/retrospectiva-2026-cerco-regulatorio-a-geracao-distribuida-se-fecha/",
-      "publishedAt": "2026-12-28T15:16:05.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/29/how-plug-in-solar-captured-the-american-imagination-in-2026/",
+      "publishedAt": "2026-12-29T12:49:00.000Z"
     },
     {
-      "title": "Curitiba fecha financiamento de € 100 milhões para ônibus elétricos e energia solar",
-      "summary": "Acordo com banco alemão KfW prevê aquisição de veículos para corredores de BRT, infraestrutura de recarga e instalação de sistemas fotovoltaicos…",
-      "category": "mercado",
+      "title": "Modelos de potência podem subestimar perdas em módulos solares bifaciais",
+      "summary": "Uma equipe internacional de pesquisadores constatou que considerar a temperatura dos módulos, o horário do dia e a resposta não linear à…",
+      "category": "tecnologia",
       "region": "BR",
       "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/28/curitiba-fecha-financiamento-de-e-100-milhoes-para-onibus-eletricos-e-energia-solar/",
-      "publishedAt": "2026-12-28T14:29:29.000Z"
+      "url": "https://www.pv-magazine-brasil.com/2026/12/29/conventional-power-prediction-models-may-underestimate-bifacial-solar-module-losses-study-finds/",
+      "publishedAt": "2026-12-29T11:49:00.000Z"
     },
     {
       "title": "Balanço 2026: setor solar avança em baterias, mas vê importação de módulos recuar mais de 40%",
@@ -73,6 +73,15 @@
       "source": "CanalEnergia",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzJ2QXFnREplb1hQZk9BWHhReHlmMXdvbm5LVlFsWGxKdFp0ZkhYaUNVdmI2VTZybmI1cTE4aDVNZXNUdFNrUUZmR2p3Z2RVTnJzUGwtUDFVWU1WOFByZkZNUmhVUHk4M21VVDF0M0JtZXZ3UUlqOUJCV2RvaDNZdFdiTjNTelBLanhmS0loby1kcEU2SlpkcmFzRXBQcHFEWFRJTjFaX0VuVzNXX1NvRlpoczBidw?oc=5",
       "publishedAt": "2026-12-28T12:44:19.000Z"
+    },
+    {
+      "title": "EPE aponta R$ 690 bi em financiamento à transição energética",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSG9nc2tsZzYwSy1qN3djdDVDTGRoOFc1TjMxOG5ONnBWd2ZvdDJfV2dzcFNGQ2tGY3dUS0xDY3NSMFNaODhheXVTUmR0R1ZCX0FRQms5S0t5aHZEVTdtTU5QRlRrUkhySl9uM01BN21VY2ZiVXJsSl9DMkJSY292N0ZQWGs5ek9lY05RZ3RqUzdMQ04yQ2NMdkVhTFRnektSXzRCR2dCRFBlY09TQkxXZlZKOWY?oc=5",
+      "publishedAt": "2026-12-29T21:15:01.000Z"
     },
     {
       "title": "Brasil tem energia limpa para liderar a IA global, mas a infraestrutura física precisa acompanhar",
