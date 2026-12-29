@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-29T04:08:55.788Z",
+  "updatedAt": "2026-12-29T17:46:11.442Z",
   "ai": false,
   "items": [
+    {
+      "title": "Consumidores com GD solar passam a arcar com 75% do Fio B nesta semana",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91RE5oX212ZEZzVGFTa2pkd0xTcFcyRWo0b2RaME15cUlES1MzTDlKVWU4dFdkd0kxNnNJYXV6UHg1WlNlZU5kd21jSTQ2eVVpY1VkSnpWU2xsWnNXMWlhV2VyRFc4RWthM0x3?oc=5",
+      "publishedAt": "2026-12-29T14:51:46.000Z"
+    },
+    {
+      "title": "Retrofit de sistemas solares abre nova frente de negócios para integradores no Brasil",
+      "summary": "Com mais de 4,8 milhões de unidades de geração distribuída instaladas, modernização de projetos existentes pode ampliar o mercado de inversores…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/29/retrofit-de-sistemas-solares-abre-nova-frente-de-negocios-para-integradores-no-brasil/",
+      "publishedAt": "2026-12-29T12:59:30.000Z"
+    },
     {
       "title": "Retrospectiva 2026: cerco regulatório à geração distribuída se fecha",
       "summary": "Com 57 GW de potência instalada no Brasil, a geração solar distribuída passa por uma redução dos incentivos econômicos, maior rigor nas regras de…",
@@ -19,15 +37,6 @@
       "source": "PV Magazine Brasil",
       "url": "https://www.pv-magazine-brasil.com/2026/12/28/curitiba-fecha-financiamento-de-e-100-milhoes-para-onibus-eletricos-e-energia-solar/",
       "publishedAt": "2026-12-28T14:29:29.000Z"
-    },
-    {
-      "title": "Governo abre consulta para exportar excedentes de energia solar e eólica",
-      "summary": "Tomada de subsídios busca definir diretrizes para comercialização de energia renovável interruptível com países vizinhos e avaliar a criação de um…",
-      "category": "regulacao",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/28/governo-abre-consulta-para-exportar-excedentes-de-energia-solar-e-eolica/",
-      "publishedAt": "2026-12-28T14:29:13.000Z"
     },
     {
       "title": "Balanço 2026: setor solar avança em baterias, mas vê importação de módulos recuar mais de 40%",
@@ -48,13 +57,22 @@
       "publishedAt": "2026-12-27T16:00:59.000Z"
     },
     {
-      "title": "Categoria: Mercado & Investimentos - Página 377 de 377",
-      "summary": "",
-      "category": "mercado",
+      "title": "Voltalia consegue incentivo fiscal para solar no RN",
+      "summary": "Usina solar Serra do Mel / Votalia (Divulgação) O Ministério de Minas e Energia (MME) aprovou o enquadramento da usina solar fotovoltaica Serra do…",
+      "category": "regulacao",
       "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdkQzYW1WT0hLRVZnOFNQVHR2dGdNN3dIM2tabU40TUp4R1lsbnFtazZFalh6Z0s4Sl9wN1VuU1hKTHh6OFB6Vi1VcHRkaF96NGRiVVIxZEJKckdjb0J6MHpZaXBqZDVLQ1pSb2hhTklzQVNIS1BPUlBWUHlwenA1bg?oc=5",
-      "publishedAt": "2026-12-28T19:05:40.000Z"
+      "source": "MegaWhat",
+      "url": "https://megawhat.uol.com.br/destaques-do-diario/voltalia-consegue-incentivo-fiscal-para-solar-no-rn/",
+      "publishedAt": "2026-12-29T16:30:00.000Z"
+    },
+    {
+      "title": "Governo quer exportar energia eólica e solar para reduzir cortes",
+      "summary": "",
+      "category": "regulacao",
+      "region": "BR",
+      "source": "CanalEnergia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzJ2QXFnREplb1hQZk9BWHhReHlmMXdvbm5LVlFsWGxKdFp0ZkhYaUNVdmI2VTZybmI1cTE4aDVNZXNUdFNrUUZmR2p3Z2RVTnJzUGwtUDFVWU1WOFByZkZNUmhVUHk4M21VVDF0M0JtZXZ3UUlqOUJCV2RvaDNZdFdiTjNTelBLanhmS0loby1kcEU2SlpkcmFzRXBQcHFEWFRJTjFaX0VuVzNXX1NvRlpoczBidw?oc=5",
+      "publishedAt": "2026-12-28T12:44:19.000Z"
     },
     {
       "title": "Brasil tem energia limpa para liderar a IA global, mas a infraestrutura física precisa acompanhar",
@@ -64,15 +82,6 @@
       "source": "CanalEnergia",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS0gxV0tibk1DSTloQ1RLZGo1ckRUd0Ftck1HSHdyc2x4eWJ0VkZtVExMaGVCeUd3aVhYdU1oemREZzBnT2R6ZUVHb0l1S1JJNkRiZmE2bEg3YmhPRzVHQVd0ZE5HX0hOLU9GSjg5QllHeV9xdlkxckZac1liWlFQRXY0NERwWnA1Mk1Bd25aY01wQlA0RldXdzRhSG50eGc1NDl6cFpZbmNURUZmbEEwT1FEV0xSWmFQSnVSWFBVNlZuOWttVDZrdGNHSjNod3EtdGhTaW4tSW9rT1RiZFE?oc=5",
       "publishedAt": "2026-12-28T14:09:54.000Z"
-    },
-    {
-      "title": "Aneel revoga outorgas de 18 usinas por atrasos e dificuldades financeiras",
-      "summary": "Usinas solares e eólicas - Foto: divulgação 2W Ecobank A Agência Nacional de Energia Elétrica (Aneel) revogou as outorgas de 18 empreendimentos de…",
-      "category": "regulacao",
-      "region": "BR",
-      "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/destaques-do-diario/aneel-revoga-outorgas-de-18-usinas-por-atrasos-e-dificuldades-financeiras/",
-      "publishedAt": "2026-12-28T14:01:39.000Z"
     }
   ],
   "tariffFlag": {
