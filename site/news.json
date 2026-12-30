@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-29T23:14:30.906Z",
+  "updatedAt": "2026-12-30T17:30:00.912Z",
   "ai": false,
   "items": [
+    {
+      "title": "O excedente solar pode ser uma vantagem competitiva do Brasil",
+      "summary": "",
+      "category": "mercado",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54b3p4WUZNQW81dHgxVlotM0tHb01WQWp1U3c5WTlyQVNxYnc4MjltSHhLZVpkM2phdWMxb2lsd0pUbXN6ejRYYTg4QXNnc1lZQl9UUExtZkpBSGZmcDNod1U2allwODFQaXVRN29SSnM?oc=5",
+      "publishedAt": "2026-12-30T14:23:28.000Z"
+    },
+    {
+      "title": "Bombas de irrigação absorvem excedentes de geração solar e reduzem curtailment em 90%",
+      "summary": "Pesquisadores desenvolveram uma estratégia de gestão pelo lado da demanda que direciona os excedentes de geração fotovoltaica para bombas de…",
+      "category": "tecnologia",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/30/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
+      "publishedAt": "2026-12-30T10:48:00.000Z"
+    },
+    {
+      "title": "Reino Unido bate recordes e energia solar de varanda abre novo mercado",
+      "summary": "O setor solar do Reino Unido bateu novos recordes em 2026, com leilões governamentais que contrataram 4,9 GW de capacidade, forte crescimento das…",
+      "category": "armazenamento",
+      "region": "INT",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/30/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+      "publishedAt": "2026-12-30T10:48:00.000Z"
+    },
     {
       "title": "Consumidores com GD solar passam a arcar com 75% do Fio B nesta semana",
       "summary": "",
@@ -21,49 +48,22 @@
       "publishedAt": "2026-12-29T12:59:30.000Z"
     },
     {
-      "title": "Como a energia solar plug-in conquistou os norte-americanos em 2026",
-      "summary": "Em 2026, a energia solar plug-in ganhou popularidade nos Estados Unidos, com projetos de lei para autorizar o uso desses dispositivos apresentados…",
-      "category": "regulacao",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/29/how-plug-in-solar-captured-the-american-imagination-in-2026/",
-      "publishedAt": "2026-12-29T12:49:00.000Z"
-    },
-    {
-      "title": "Modelos de potência podem subestimar perdas em módulos solares bifaciais",
-      "summary": "Uma equipe internacional de pesquisadores constatou que considerar a temperatura dos módulos, o horário do dia e a resposta não linear à…",
-      "category": "tecnologia",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/29/conventional-power-prediction-models-may-underestimate-bifacial-solar-module-losses-study-finds/",
-      "publishedAt": "2026-12-29T11:49:00.000Z"
-    },
-    {
-      "title": "Balanço 2026: setor solar avança em baterias, mas vê importação de módulos recuar mais de 40%",
-      "summary": "",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ic0lMUUNEWlpzOUlPVzkwOG5WbXFiQUhEOHpUb2dMaEhyRDYtcUNtblFWU1V2X3ZCT1lZZGpMenNuTTZvMTVBTFRzcEVoejdOSmQ0S3FnbDMtS3diOWFNd2RSNi0yOWNnQmRjUWlTOA?oc=5",
-      "publishedAt": "2026-12-27T20:00:32.000Z"
-    },
-    {
-      "title": "Capacidade solar dos Estados Unidos deve quase triplicar até 2035",
+      "title": "Marina Migliaccio, Autor em Canal Solar - Página 2 de 2",
       "summary": "",
       "category": "mercado",
-      "region": "INT",
+      "region": "BR",
       "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FUUNBa3FwZWhzSUhPSmg4Q1RmbmxsSDVkZE9TODhlRERwOTlfRFpDVThKREhKczA3UXZTZkx4QlNHdjRyWmNubTg1UWU5RE1TUEZMck1wUlYzVWJkZHp1VVU2SEllZmI5RWl3VzhhRDNianJfeXZreVcybDhNUQ?oc=5",
-      "publishedAt": "2026-12-27T16:00:59.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GVjBoR0xIZDk5QlhlZTlrdlltOWlpLWlGcXJJYVBWX1ZrMWlCbUpWTFFBM29nTHgtdzVWdDQ1OENMcUlVTDBlTkRuaUU1bEdFMUhZU1VaSkQ0ckRtdWJ0TTNhN1kzc1ExdXc?oc=5",
+      "publishedAt": "2026-12-29T09:16:15.000Z"
     },
     {
-      "title": "Voltalia consegue incentivo fiscal para solar no RN",
-      "summary": "Usina solar Serra do Mel / Votalia (Divulgação) O Ministério de Minas e Energia (MME) aprovou o enquadramento da usina solar fotovoltaica Serra do…",
-      "category": "regulacao",
+      "title": "CEB desiste de solar centralizada e prioriza GD no plano de negócios 2027-2031",
+      "summary": "GD Solar/ Crédito: Marcos Santos (USP) A Companhia Energética de Brasília (CEB) concentrará os investimentos na expansão da geração solar…",
+      "category": "mercado",
       "region": "BR",
       "source": "MegaWhat",
-      "url": "https://megawhat.uol.com.br/destaques-do-diario/voltalia-consegue-incentivo-fiscal-para-solar-no-rn/",
-      "publishedAt": "2026-12-29T16:30:00.000Z"
+      "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/ceb-desiste-de-solar-centralizada-e-prioriza-gd-no-plano-de-negocios-2027-2031/",
+      "publishedAt": "2026-12-30T17:10:00.000Z"
     },
     {
       "title": "Governo quer exportar energia eólica e solar para reduzir cortes",
