@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-30T23:23:46.748Z",
+  "updatedAt": "2026-12-31T17:45:01.465Z",
   "ai": false,
   "items": [
+    {
+      "title": "Carports solares podem aumentar rentabilidade da recarga de veículos elétricos por meio de comunidades de energia",
+      "summary": "Pesquisadores na Itália avaliaram o desempenho econômico e ambiental de estações de recarga de veículos elétricos abastecidas por energia solar e…",
+      "category": "precos",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/31/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/",
+      "publishedAt": "2026-12-31T13:08:00.000Z"
+    },
+    {
+      "title": "UFPI identifica 45,2 mil km² aptos para usinas solares no Piauí",
+      "summary": "Levantamento desenvolvido por pesquisadores da Universidade Federal do Piauí mapeia áreas equivalentes a 17,94% do território estadual com…",
+      "category": "tecnologia",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/31/ufpi-identifica-452-mil-km%c2%b2-aptos-para-usinas-solares-no-piaui/",
+      "publishedAt": "2026-12-31T12:23:00.000Z"
+    },
+    {
+      "title": "Retrospectiva 2026: Demanda por sistemas off-grid impulsiona mercado solar na África Subsaariana",
+      "summary": "O mercado solar da África Subsaariana acelerou em 2026, impulsionado pela rápida expansão das usinas de grande porte na Zâmbia, pelo mercado…",
+      "category": "armazenamento",
+      "region": "BR",
+      "source": "PV Magazine Brasil",
+      "url": "https://www.pv-magazine-brasil.com/2026/12/31/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/",
+      "publishedAt": "2026-12-31T10:08:00.000Z"
+    },
     {
       "title": "O excedente solar pode ser uma vantagem competitiva do Brasil",
       "summary": "",
@@ -12,24 +39,6 @@
       "publishedAt": "2026-12-30T14:23:28.000Z"
     },
     {
-      "title": "Bombas de irrigação absorvem excedentes de geração solar e reduzem curtailment em 90%",
-      "summary": "Pesquisadores desenvolveram uma estratégia de gestão pelo lado da demanda que direciona os excedentes de geração fotovoltaica para bombas de…",
-      "category": "tecnologia",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/30/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
-      "publishedAt": "2026-12-30T10:48:00.000Z"
-    },
-    {
-      "title": "Reino Unido bate recordes e energia solar de varanda abre novo mercado",
-      "summary": "O setor solar do Reino Unido bateu novos recordes em 2026, com leilões governamentais que contrataram 4,9 GW de capacidade, forte crescimento das…",
-      "category": "armazenamento",
-      "region": "INT",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/30/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
-      "publishedAt": "2026-12-30T10:48:00.000Z"
-    },
-    {
       "title": "Consumidores com GD solar passam a arcar com 75% do Fio B nesta semana",
       "summary": "",
       "category": "mercado",
@@ -37,15 +46,6 @@
       "source": "Canal Solar",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91RE5oX212ZEZzVGFTa2pkd0xTcFcyRWo0b2RaME15cUlES1MzTDlKVWU4dFdkd0kxNnNJYXV6UHg1WlNlZU5kd21jSTQ2eVVpY1VkSnpWU2xsWnNXMWlhV2VyRFc4RWthM0x3?oc=5",
       "publishedAt": "2026-12-29T14:51:46.000Z"
-    },
-    {
-      "title": "Retrofit de sistemas solares abre nova frente de negócios para integradores no Brasil",
-      "summary": "Com mais de 4,8 milhões de unidades de geração distribuída instaladas, modernização de projetos existentes pode ampliar o mercado de inversores…",
-      "category": "armazenamento",
-      "region": "BR",
-      "source": "PV Magazine Brasil",
-      "url": "https://www.pv-magazine-brasil.com/2026/12/29/retrofit-de-sistemas-solares-abre-nova-frente-de-negocios-para-integradores-no-brasil/",
-      "publishedAt": "2026-12-29T12:59:30.000Z"
     },
     {
       "title": "Marina Migliaccio, Autor em Canal Solar - Página 2 de 2",
@@ -66,13 +66,13 @@
       "publishedAt": "2026-12-30T17:10:00.000Z"
     },
     {
-      "title": "Governo quer exportar energia eólica e solar para reduzir cortes",
-      "summary": "",
-      "category": "regulacao",
+      "title": "ONS prepara novas medidas para controlar excedente de energia",
+      "summary": "<p><p style=\"text-align:center;\"><a class=\"\"…",
+      "category": "mercado",
       "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzJ2QXFnREplb1hQZk9BWHhReHlmMXdvbm5LVlFsWGxKdFp0ZkhYaUNVdmI2VTZybmI1cTE4aDVNZXNUdFNrUUZmR2p3Z2RVTnJzUGwtUDFVWU1WOFByZkZNUmhVUHk4M21VVDF0M0JtZXZ3UUlqOUJCV2RvaDNZdFdiTjNTelBLanhmS0loby1kcEU2SlpkcmFzRXBQcHFEWFRJTjFaX0VuVzNXX1NvRlpoczBidw?oc=5",
-      "publishedAt": "2026-12-28T12:44:19.000Z"
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+      "publishedAt": "2026-12-31T17:12:00.000Z"
     },
     {
       "title": "EPE aponta R$ 690 bi em financiamento à transição energética",
@@ -82,15 +82,6 @@
       "source": "CanalEnergia",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSG9nc2tsZzYwSy1qN3djdDVDTGRoOFc1TjMxOG5ONnBWd2ZvdDJfV2dzcFNGQ2tGY3dUS0xDY3NSMFNaODhheXVTUmR0R1ZCX0FRQms5S0t5aHZEVTdtTU5QRlRrUkhySl9uM01BN21VY2ZiVXJsSl9DMkJSY292N0ZQWGs5ek9lY05RZ3RqUzdMQ04yQ2NMdkVhTFRnektSXzRCR2dCRFBlY09TQkxXZlZKOWY?oc=5",
       "publishedAt": "2026-12-29T21:15:01.000Z"
-    },
-    {
-      "title": "Brasil tem energia limpa para liderar a IA global, mas a infraestrutura física precisa acompanhar",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS0gxV0tibk1DSTloQ1RLZGo1ckRUd0Ftck1HSHdyc2x4eWJ0VkZtVExMaGVCeUd3aVhYdU1oemREZzBnT2R6ZUVHb0l1S1JJNkRiZmE2bEg3YmhPRzVHQVd0ZE5HX0hOLU9GSjg5QllHeV9xdlkxckZac1liWlFQRXY0NERwWnA1Mk1Bd25aY01wQlA0RldXdzRhSG50eGc1NDl6cFpZbmNURUZmbEEwT1FEV0xSWmFQSnVSWFBVNlZuOWttVDZrdGNHSjNod3EtdGhTaW4tSW9rT1RiZFE?oc=5",
-      "publishedAt": "2026-12-28T14:09:54.000Z"
     }
   ],
   "tariffFlag": {
