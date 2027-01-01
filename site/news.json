@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-31T23:15:57.275Z",
+  "updatedAt": "2027-01-01T17:58:33.803Z",
   "ai": false,
   "items": [
+    {
+      "title": "Índia amplia exigência de uso de células solares nacionais e restringe importações da China",
+      "summary": "",
+      "category": "tecnologia",
+      "region": "INT",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mYlRiTFNTTnhQVGFLQ0ZCU09rZzdEREtnR1dEWnJ1a0MxTG9jTUZZbUNiVmdyclYxeXhhYVl4d0NpMHRLOXloUnBjbHdkUGNaSklDUi0wdWdtRG5DdTlzZEFyeWJCZFFjVkJxYzNWX2hXemk2?oc=5",
+      "publishedAt": "2027-01-01T17:00:14.000Z"
+    },
     {
       "title": "Carports solares podem aumentar rentabilidade da recarga de veículos elétricos por meio de comunidades de energia",
       "summary": "Pesquisadores na Itália avaliaram o desempenho econômico e ambiental de estações de recarga de veículos elétricos abastecidas por energia solar e…",
@@ -39,24 +48,6 @@
       "publishedAt": "2026-12-30T14:23:28.000Z"
     },
     {
-      "title": "Consumidores com GD solar passam a arcar com 75% do Fio B nesta semana",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91RE5oX212ZEZzVGFTa2pkd0xTcFcyRWo0b2RaME15cUlES1MzTDlKVWU4dFdkd0kxNnNJYXV6UHg1WlNlZU5kd21jSTQ2eVVpY1VkSnpWU2xsWnNXMWlhV2VyRFc4RWthM0x3?oc=5",
-      "publishedAt": "2026-12-29T14:51:46.000Z"
-    },
-    {
-      "title": "Marina Migliaccio, Autor em Canal Solar - Página 2 de 2",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GVjBoR0xIZDk5QlhlZTlrdlltOWlpLWlGcXJJYVBWX1ZrMWlCbUpWTFFBM29nTHgtdzVWdDQ1OENMcUlVTDBlTkRuaUU1bEdFMUhZU1VaSkQ0ckRtdWJ0TTNhN1kzc1ExdXc?oc=5",
-      "publishedAt": "2026-12-29T09:16:15.000Z"
-    },
-    {
       "title": "CEB desiste de solar centralizada e prioriza GD no plano de negócios 2027-2031",
       "summary": "GD Solar/ Crédito: Marcos Santos (USP) A Companhia Energética de Brasília (CEB) concentrará os investimentos na expansão da geração solar…",
       "category": "mercado",
@@ -64,6 +55,15 @@
       "source": "MegaWhat",
       "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/ceb-desiste-de-solar-centralizada-e-prioriza-gd-no-plano-de-negocios-2027-2031/",
       "publishedAt": "2026-12-30T17:10:00.000Z"
+    },
+    {
+      "title": "Preços de wafers e células caem em 2026, enquanto módulos encarecem em alguns mercados",
+      "summary": "",
+      "category": "precos",
+      "region": "BR",
+      "source": "Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtSlJER0VTWTFUUUxKQ1NLcldiVzBkRV9nV0R6Smc5SW1tcjdWeG5lcUV4SEdjTi1wWmk3TWxCNjZzZUdhTGFiSVNKcWIwdzZIVHh1dFptYV9abHlkb3pDYVI3Z0NNVEI3VFN6NXZpUG54RjJVNXo2QXMxT3gzZw?oc=5",
+      "publishedAt": "2027-01-01T13:00:40.000Z"
     },
     {
       "title": "ONS prepara novas medidas para controlar excedente de energia",
