@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:58:33.803Z",
+  "updatedAt": "2027-01-01T23:28:09.868Z",
   "ai": false,
   "items": [
     {
@@ -73,15 +73,6 @@
       "source": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
       "publishedAt": "2026-12-31T17:12:00.000Z"
-    },
-    {
-      "title": "EPE aponta R$ 690 bi em financiamento à transição energética",
-      "summary": "",
-      "category": "mercado",
-      "region": "BR",
-      "source": "CanalEnergia",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSG9nc2tsZzYwSy1qN3djdDVDTGRoOFc1TjMxOG5ONnBWd2ZvdDJfV2dzcFNGQ2tGY3dUS0xDY3NSMFNaODhheXVTUmR0R1ZCX0FRQms5S0t5aHZEVTdtTU5QRlRrUkhySl9uM01BN21VY2ZiVXJsSl9DMkJSY292N0ZQWGs5ek9lY05RZ3RqUzdMQ04yQ2NMdkVhTFRnektSXzRCR2dCRFBlY09TQkxXZlZKOWY?oc=5",
-      "publishedAt": "2026-12-29T21:15:01.000Z"
     }
   ],
   "tariffFlag": {
